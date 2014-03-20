@@ -48,6 +48,7 @@ Query parameters
 Response
   * Boundary ID.
   * Boundary Name.
+
 Query parameters
    * format. Optional (CSV, JSON). Default JSON.
 
@@ -55,6 +56,7 @@ Query parameters
 Response
   * Boundary ID.
   * Boundary Name.
+
 Query parameters
    * format. Optional (CSV, JSON). Default JSON.
 
@@ -62,29 +64,33 @@ Query parameters
 Response
   * Boundary ID.
   * Boundary Name.
+
 Query parameters
-   * format. Optional (CSV, JSON). Default JSON.
+  * format. Optional (CSV, JSON). Default JSON.
 
 ### 4. GET /api/boundary/blocks. Returns all blocks.
 Response
   * Boundary ID.
   * Boundary Name.
+
 Query parameters
-   * format. Optional (CSV, JSON). Default JSON.
+  * format. Optional (CSV, JSON). Default JSON.
 
 ### 5. GET /api/boundary/blocks/:id/clusters. Returns all clusters in the block
 Response
   * Boundary ID.
   * Boundary Name.
+
 Query parameters
-   * format. Optional (CSV, JSON). Default JSON.
+  * format. Optional (CSV, JSON). Default JSON.
 
 ### 6. GET /api/boundary/clusters. Returns all clusters.
 Response
   * Boundary ID.
   * Boundary Name.
+
 Query parameters
-   * format. Optional (CSV, JSON). Default JSON.
+  * format. Optional (CSV, JSON). Default JSON.
  
 ## Geo.
 1. School points
