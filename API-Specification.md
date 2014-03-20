@@ -10,7 +10,7 @@ Query parameters
 
 Pagination - specify page number in the response.
 
-Response structure - `{'page': 1, 'total': 500, 'schools': [schools]}`
+Response - `{'page': 1, 'total': 500, 'schools': [schools]}`
 
 ***
 
@@ -21,7 +21,7 @@ Query parameters
 
 Pagination - specify page number in the response.
 
-Response structure  - `{'page': 1, 'total': 500, 'schools': [schools]}`
+Response - `{'page': 1, 'total': 500, 'schools': [schools]}`
 
   * DISE Code 
   * Type
