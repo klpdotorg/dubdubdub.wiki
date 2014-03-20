@@ -1,8 +1,14 @@
 API endpoints are broadly classified based on the Entities:
 (Note: the URL structure is not very well thought. We can always change it. Unless otherwise noted, all response is JSON.)
+We are sticking to how the [Twitter API](https://dev.twitter.com/docs/api/1.1) is and following some pagination aspects of [WorldBank API](http://data.worldbank.org/node/11).
 
 ## Schools
-1. GET /api/schools/list. Returns all the school name and IDs.
+1. GET /api/schools/list. Returns first 50 school name and IDs. Paginated.
+  * Pagination - specify page number in the response.
+  * Query parameters
+    * format. Optional (CSV, JSON). Default JSON.
+    * page. Optional. Default 1.
+  * Response structure `{'page': 1, 'total': 500, 'schools': [schools]}`
 2. GET /api/schools/info. Returns the following for each school.
   * DISE Code 
   * Type
