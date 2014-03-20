@@ -41,17 +41,50 @@ Query parameters
 
 ### 5. GET /api/schools/bounds/:bounds. Return everything in 2 for all schools within the bounding box.
 Query parameters
-   * format. Optional (CSV, GeoJSON). Default GeoJSON.
+   * format. Optional (CSV, JSON). Default JSON.
 
 ## Boundary
-1. GET /api/boundary/districts. Returns all districts.
+### 1. GET /api/boundary/districts. Returns all districts.
+Response
   * Boundary ID.
   * Boundary Name.
-2. GET /api/boundary/districts/:id/blocks. Returns all blocks in the district.
-3. GET /api/boundary/districts/:id/clusters. Returns all clusters in the district.
-4. GET /api/boundary/blocks. Returns all blocks.
-5. GET /api/boundary/blocks/:id/clusters. Returns all clusters in the block
-6. GET /api/boundary/clusters. Returns all clusters.
+Query parameters
+   * format. Optional (CSV, JSON). Default JSON.
+
+### 2. GET /api/boundary/districts/:id/blocks. Returns all blocks in the district.
+Response
+  * Boundary ID.
+  * Boundary Name.
+Query parameters
+   * format. Optional (CSV, JSON). Default JSON.
+
+### 3. GET /api/boundary/districts/:id/clusters. Returns all clusters in the district.
+Response
+  * Boundary ID.
+  * Boundary Name.
+Query parameters
+   * format. Optional (CSV, JSON). Default JSON.
+
+### 4. GET /api/boundary/blocks. Returns all blocks.
+Response
+  * Boundary ID.
+  * Boundary Name.
+Query parameters
+   * format. Optional (CSV, JSON). Default JSON.
+
+### 5. GET /api/boundary/blocks/:id/clusters. Returns all clusters in the block
+Response
+  * Boundary ID.
+  * Boundary Name.
+Query parameters
+   * format. Optional (CSV, JSON). Default JSON.
+
+### 6. GET /api/boundary/clusters. Returns all clusters.
+Response
+  * Boundary ID.
+  * Boundary Name.
+Query parameters
+   * format. Optional (CSV, JSON). Default JSON.
  
 ## Geo.
 1. School points
