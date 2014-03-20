@@ -21,6 +21,7 @@ Pagination - specify page number in the response.
 
 Response - `{'page': 1, 'total': 500, 'schools': [schools]}`
 
+  * KLP ID
   * DISE Code 
   * Type
   * Management
