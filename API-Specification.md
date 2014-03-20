@@ -32,10 +32,16 @@ Response - `{'page': 1, 'total': 500, 'schools': [schools]}`
 
 ***
 
-3. GET /api/schools/dise/:year. Returns all the DISE variables. 
-4. GET /api/schools/school/:id. Return everything in 2 for a particular school.
-5. GET /api/schools/bounds/:bounds. Return all schools within the bounding box.
-6. GET /api/schools/district/:district_name. Return all schools within a district.
+### 3. GET /api/schools/dise/:year. Returns all the DISE variables. Paginated 
+Query parameters
+   * format. Optional (CSV, JSON). Default JSON.
+   * page. Optional. Default 1.
+
+Pagination - specify page number in the response.
+
+### 4. GET /api/schools/school/:id. Return everything in 2 for a particular school.
+### 5. GET /api/schools/bounds/:bounds. Return all schools within the bounding box.
+### 6. GET /api/schools/district/:district_name. Return all schools within a district.
 
 ## Boundary
 1. GET /api/boundary/districts. Returns all districts.
