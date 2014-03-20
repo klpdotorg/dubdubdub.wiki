@@ -15,6 +15,14 @@ API endpoints are broadly classified based on the Entities:
 5. GET /api/schools/bounds/:bounds. Return all schools within the bounding box.
 6. GET /api/schools/district/:district_name. Return all schools within a district.
 
+## Boundary
+1. GET /api/boundary/districts. Returns all districts.
+2. GET /api/boundary/districts/:id/blocks. Returns all blocks in the district.
+3. GET /api/boundary/districts/:id/clusters. Returns all clusters in the district.
+4. GET /api/boundary/blocks. Returns all blocks.
+5. GET /api/boundary/blocks/:id/clusters. Returns all clusters in the block
+6. GET /api/boundary/clusters. Returns all clusters.
+ 
 ## Geo.
 1. School points
 2. District/Block/Cluster heirarchy. 
