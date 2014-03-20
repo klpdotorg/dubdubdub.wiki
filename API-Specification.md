@@ -5,7 +5,7 @@ We are sticking to how the [Twitter API](https://dev.twitter.com/docs/api/1.1) i
 ## Schools
 ### 1. GET /api/schools/list. Returns 50 school name and IDs. Paginated.
 Query parameters
-   * format. Optional (CSV, JSON). Default JSON.
+   * format. Optional (CSV, GeoJSON). Default GeoJSON.
    * page. Optional. Default 1.
 
 Pagination - specify page number in the response.
@@ -14,7 +14,7 @@ Response - `{'page': 1, 'total': 500, 'schools': [schools]}`
 
 ### 2. GET /api/schools/info. Returns following for 50 schools. Paginated.
 Query parameters
-   * format. Optional (CSV, JSON). Default JSON.
+   * format. Optional (CSV, GeoJSON). Default GeoJSON.
    * page. Optional. Default 1.
 
 Pagination - specify page number in the response.
@@ -41,7 +41,7 @@ Query parameters
 
 ### 5. GET /api/schools/bounds/:bounds. Return everything in 2 for all schools within the bounding box.
 Query parameters
-   * format. Optional (CSV, JSON). Default JSON.
+   * format. Optional (CSV, GeoJSON). Default GeoJSON.
 
 ## Boundary
 ### 1. GET /api/boundary/districts. Returns all districts.
@@ -50,7 +50,7 @@ Response
   * Boundary Name.
 
 Query parameters
-   * format. Optional (CSV, JSON). Default JSON.
+   * format. Optional (CSV, GeoJSON). Default GeoJSON.
 
 ### 2. GET /api/boundary/districts/:id/blocks. Returns all blocks in the district.
 Response
@@ -58,7 +58,7 @@ Response
   * Boundary Name.
 
 Query parameters
-   * format. Optional (CSV, JSON). Default JSON.
+   * format. Optional (CSV, GeoJSON). Default GeoJSON.
 
 ### 3. GET /api/boundary/districts/:id/clusters. Returns all clusters in the district.
 Response
@@ -66,7 +66,7 @@ Response
   * Boundary Name.
 
 Query parameters
-  * format. Optional (CSV, JSON). Default JSON.
+  * format. Optional (CSV, GeoJSON). Default GeoJSON.
 
 ### 4. GET /api/boundary/blocks. Returns all blocks.
 Response
@@ -74,7 +74,7 @@ Response
   * Boundary Name.
 
 Query parameters
-  * format. Optional (CSV, JSON). Default JSON.
+  * format. Optional (CSV, GeoJSON). Default GeoJSON.
 
 ### 5. GET /api/boundary/blocks/:id/clusters. Returns all clusters in the block
 Response
@@ -82,7 +82,7 @@ Response
   * Boundary Name.
 
 Query parameters
-  * format. Optional (CSV, JSON). Default JSON.
+  * format. Optional (CSV, GeoJSON). Default GeoJSON.
 
 ### 6. GET /api/boundary/clusters. Returns all clusters.
 Response
@@ -90,13 +90,19 @@ Response
   * Boundary Name.
 
 Query parameters
-  * format. Optional (CSV, JSON). Default JSON.
+  * format. Optional (CSV, GeoJSON). Default GeoJSON.
  
 ## Geo.
-1. School points
-2. District/Block/Cluster heirarchy. 
-3. PIN
-4. MP/MLA and other administrative boundaries.
+Query parameters
+  * geometry. Optional (yes, no). Default no. Specifies if the geometry (point, line, polygon) should be returned.
+  * format. Optional (CSV, GeoJSON). If geometry=yes, return GeoJSON. Default JSON.
+
+### 1. /api/geo/district/:school_id - Returns the district where school belongs.
+### 2. /api/geo/block/:school_id - Returns the block where school belong. 
+### 3. /api/geo/cluster/:school_id - Returns the cluster where school belong. 
+### 4. /api/geo/pin/:school_id - Returns the pincode where school belong. 
+### 5. /api/geo/mp/:school_id - Returns the MP constituency.
+### 6. /api/geo/mla/:school_id - Returns the MLA constituency.
 
 ## Users.
 1. New users
