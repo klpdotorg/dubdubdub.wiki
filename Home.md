@@ -1,1 +1,1 @@
-Welcome to the dubdubdub wiki!
+1. [API Specifications](https://github.com/klpdotorg/dubdubdub/wiki/API-Specification.)
