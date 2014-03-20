@@ -12,8 +12,6 @@ Pagination - specify page number in the response.
 
 Response - `{'page': 1, 'total': 500, 'schools': [schools]}`
 
-***
-
 ### 2. GET /api/schools/info. Returns following for 50 schools. Paginated.
 Query parameters
    * format. Optional (CSV, JSON). Default JSON.
@@ -29,8 +27,6 @@ Response - `{'page': 1, 'total': 500, 'schools': [schools]}`
   * Category
   * Address
   * Photos
-
-***
 
 ### 3. GET /api/schools/dise/:year. Returns all the DISE variables. Paginated 
 Query parameters
