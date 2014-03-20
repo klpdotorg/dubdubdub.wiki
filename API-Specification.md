@@ -36,8 +36,12 @@ Query parameters
 Pagination - specify page number in the response.
 
 ### 4. GET /api/schools/school/:id. Return everything in 2 for a particular school.
-### 5. GET /api/schools/bounds/:bounds. Return all schools within the bounding box.
-### 6. GET /api/schools/district/:district_name. Return all schools within a district.
+Query parameters
+   * format. Optional (CSV, JSON). Default JSON.
+
+### 5. GET /api/schools/bounds/:bounds. Return everything in 2 for all schools within the bounding box.
+Query parameters
+   * format. Optional (CSV, GeoJSON). Default GeoJSON.
 
 ## Boundary
 1. GET /api/boundary/districts. Returns all districts.
