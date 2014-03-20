@@ -10,10 +10,10 @@ API endpoints are broadly classified based on the Entities:
   * Category
   * Address
   * Photos
-3. GET /api/schools/dise/<year>. Returns all the DISE variables. 
-4. GET /api/schools/school/<id>. Return everything in 2 for a particular school.
-5. GET /api/schools/bounds/<bounds>. Return all schools within the bounding box.
-6. GET /api/schools/district/<district_name>. Return all schools within a district.
+3. GET /api/schools/dise/:year. Returns all the DISE variables. 
+4. GET /api/schools/school/:id. Return everything in 2 for a particular school.
+5. GET /api/schools/bounds/:bounds. Return all schools within the bounding box.
+6. GET /api/schools/district/:district_name. Return all schools within a district.
 
 ## Geo.
 1. School points
