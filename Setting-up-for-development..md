@@ -6,8 +6,8 @@ We use Vagrant for development. Here's everything you need to know about setting
 
 ## Install Virtualbox
 1. Ubuntu
-  `wget http://download.virtualbox.org/virtualbox/4.3.4/virtualbox-4.3_4.3.4-91027~Ubuntu~raring_amd64.deb \
-sudo dpkg -i virtualbox-4.3_4.3.4-91027~Ubuntu~raring_amd64.deb`
+  `wget http://download.virtualbox.org/virtualbox/4.3.4/virtualbox-4.3_4.3.4-91027~Ubuntu~raring_amd64.deb`
+  `sudo dpkg -i virtualbox-4.3_4.3.4-91027~Ubuntu~raring_amd64.deb`
 2. [Download for OS X](http://download.virtualbox.org/virtualbox/4.3.8/VirtualBox-4.3.8-92456-OSX.dmg)
 
 ## Clone the code
