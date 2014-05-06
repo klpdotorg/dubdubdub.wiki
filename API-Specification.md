@@ -7,6 +7,7 @@ We are sticking to how the [Twitter API](https://dev.twitter.com/docs/api/1.1) i
 Query parameters
    * format. Optional (CSV, GeoJSON). Default GeoJSON.
    * page. Optional. Default 1.
+   * bbox. Optional.
 
 Pagination - specify page number in the response.
 
@@ -16,6 +17,7 @@ Response - `{'page': 1, 'total': 500, 'schools': [schools]}`
 Query parameters
    * format. Optional (CSV, GeoJSON). Default GeoJSON.
    * page. Optional. Default 1.
+   * bbox. Optional
 
 Pagination - specify page number in the response.
 
@@ -33,6 +35,7 @@ Response - `{'page': 1, 'total': 500, 'schools': [schools]}`
 Query parameters
    * format. Optional (CSV, JSON). Default JSON.
    * page. Optional. Default 1.
+   * bbox. Optional
 
 Pagination - specify page number in the response.
 
@@ -40,9 +43,9 @@ Pagination - specify page number in the response.
 Query parameters
    * format. Optional (CSV, JSON). Default JSON.
 
-### 5. GET /api/schools/bounds/:bounds. Return everything in 2 for all schools within the bounding box.
-Query parameters
-   * format. Optional (CSV, GeoJSON). Default GeoJSON.
+~~ ### 5. GET /api/schools/bounds/:bounds. Return everything in 2 for all schools within the bounding box. ~~
+~~ Query parameters ~~
+~~   * format. Optional (CSV, GeoJSON). Default GeoJSON. ~~
 
 ## Boundary
 ### 1. GET /api/boundary/districts. Returns all districts.
