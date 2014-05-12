@@ -124,5 +124,7 @@ Query parameters
 ## Reports.
 1. Fetch reports based on hierarchy
 
-## Assessments
-1. 
+## Data Exports
+### 1. Schools
+### 2. SSLC
+### 3. DISE 
