@@ -50,6 +50,7 @@ Query parameters
 Response
   * Boundary ID.
   * Boundary Name.
+  * Type. (either 'preschool' or 'school')
 
 Query parameters
    * format. Optional (CSV, GeoJSON). Default GeoJSON.
