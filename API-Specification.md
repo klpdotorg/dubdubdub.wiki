@@ -28,8 +28,19 @@ Response - `{'page': 1, 'total': 500, 'schools': [schools]}`
   * Type
   * Management
   * Category
+  * Medium of Instruction
+  * Gender
   * Address
+  * Landmark
+  * Identifiers
+  * Buses
   * Photos
+  * MLA Constituency
+  * MLA Details
+  * MP Constituency
+  * MP Details
+  * Ward
+  * Corporator Details
 
 ### 3. GET /api/v:version/schools/dise/:year. Returns all the DISE variables. Paginated 
 Query parameters
