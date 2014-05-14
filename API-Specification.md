@@ -73,6 +73,9 @@ Query parameters
   * Managemennt
   * Mother Tongue Profile - "school_mt_tb": {"Urdu": 3, "Others": 0, "Tamil": 4, "Telugu": 2, "Kannada": 79}
 
+### 7. GET /api/v:version/schools/school/:id/programmes. Return the following
+  * Assessments - "assessments": "Remedial_Math-Level2|2008|3|Akshara Foundation,English|2010|15|Akshara Foundation,Reading|2006|1|Akshara Foundation" - @meghaklp help us make sense of this please? 
+
 ## Boundary
 ### 1. GET /api/v:version/boundary/districts. Returns all districts.
 Response
