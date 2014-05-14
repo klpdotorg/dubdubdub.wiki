@@ -24,7 +24,11 @@ Pagination - specify page number in the response.
 Response - `{'page': 1, 'total': 500, 'schools': [schools]}`
 
   * KLP ID
-  * DISE Code 
+  * DISE Code
+  * District
+  * Block
+  * Cluster 
+  * Coordinates
   * Type
   * Management
   * Category
@@ -55,6 +59,19 @@ Query parameters
    * format. Optional (CSV, JSON). Default JSON.
 
 ### ~~5. GET /api/v:version/schools/bounds/:bounds. Return everything in 2 for all schools within the bounding box.~~
+
+### 6. GET /api/v:version/schools/school/:id/demographics. Return the following for a particular school
+  * Gender
+  * Academic Year
+  * Number of Girls
+  * Number of Boys
+  * Number of Students
+  * Number of Girls in DISE
+  * Number of Boys in DISE
+  * Number of Students in DISE
+  * Medium of Instruction
+  * Managemennt
+  * Mother Tongue Profile - "school_mt_tb": {"Urdu": 3, "Others": 0, "Tamil": 4, "Telugu": 2, "Kannada": 79}
 
 ## Boundary
 ### 1. GET /api/v:version/boundary/districts. Returns all districts.
