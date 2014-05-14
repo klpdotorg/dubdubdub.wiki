@@ -76,6 +76,18 @@ Query parameters
 ### 7. GET /api/v:version/schools/school/:id/programmes. Return the following
   * Assessments - "assessments": "Remedial_Math-Level2|2008|3|Akshara Foundation,English|2010|15|Akshara Foundation,Reading|2006|1|Akshara Foundation" - @meghaklp help us make sense of this please? 
 
+### 8. GET /api/v:version/schools/school/:id/finance.
+  * School Grant (SG)
+  * Teacher Learning Material Grant (TLM)
+  * School Maintenance Grant (SMG)
+  * SG Expenditure in DISE
+  * TLM Expenditure in DISE
+  * Classroom Count - string (example - "With more than 3 classrooms") @meghaklp need clarity.
+  * Teacher Count
+  * Type of School - upper primary/lower primary.
+  * SG Recieved in DISE
+  * TLM Recieved in DISE
+
 ## Boundary
 ### 1. GET /api/v:version/boundary/districts. Returns all districts.
 Response
