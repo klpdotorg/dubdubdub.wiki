@@ -134,6 +134,24 @@ Query parameters
       * Has Mid-day Meal facility
       * Had a medical camp in the previous year   
 
+### 10. GET /api/v:version/schools/school/:id/library
+ * Library Infrastructure (This is from the libinfra DB/View)
+ * Library Type (Hub or Spoke)
+   * Status of the Library
+   * Number of Chairs
+   * Number of Tables
+   * Number of Racks
+   * Number of Books
+   * Number of Computers
+   * Number of UPS(s)
+ * Library Reading Patterns (This is from the Library DB/VW, This is a 3D
+matrix of data, not sure how to describe this)
+ * Number of books borrowed / read per level (GROWBY, ie, Green, Red...
+   Green being lowest level of difficulty) per month  per class
+   * Number of books borrowed / read per language per month  per class
+   * Number of books in the library as per DISE (We don't show this
+today, but we could)
+
 ## Boundary
 ### 1. GET /api/v:version/boundary/districts. Returns all districts.
 Response
