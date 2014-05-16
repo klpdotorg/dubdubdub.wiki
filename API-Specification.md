@@ -88,7 +88,7 @@ Query parameters
   * SG Recieved in DISE
   * TLM Recieved in DISE
 
-9. GET /api/v:version/schools/school/:id/infrastructure
+### 9. GET /api/v:version/schools/school/:id/infrastructure
   * Number of Girls
   * Number of Boys
   * Student Count
