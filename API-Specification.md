@@ -88,6 +88,52 @@ Query parameters
   * SG Recieved in DISE
   * TLM Recieved in DISE
 
+9. GET /api/v:version/schools/school/:id/infrastructure
+  * Number of Girls
+  * Number of Boys
+  * Student Count
+  * Teacher Count
+  * Number of books in DISE
+  * Lowest Class
+  * Highest Class
+  * Classroom count
+  * Type
+  * Status
+  * DISE RTE details
+    * Mid-day meal facilities 
+      * Number of days meals were served last year.
+      * Number of boys opting for meals
+      * Number of girls opting for meals
+      * Number of meals served last year
+    * SDMC Detials
+      * Number of female Local leaders
+      * Number of male Local leaders
+      * Number of male members
+      * Number of male parent-members
+      * Has the SDMC been constituted?
+      * Number of meetings held last year
+      * Number of female members
+  * DISE Facility
+    * Toilet Facilities
+      * Has Common Toilets
+      * Has Separate Toilets for Girls
+    * Basic Infrastructure (yes/no)
+      * Is in a Rent-free Pucca Building
+      * Has a ramp for disabled children
+      * Has a Playground
+      * Has Secure Boundary walls
+      * Has a Separate Room for the Head Master
+      * Has Classrooms That Need No Repairs
+      * Has Electricity Supply
+    * Learning Environment
+      * Has Blackboards for all Classrooms
+      * Has a Computer Lab
+      * Has a Library with Books
+    * Nutrition and Hygiene
+      * Has Drinking Water Facilities
+      * Has Mid-day Meal facility
+      * Had a medical camp in the previous year   
+
 ## Boundary
 ### 1. GET /api/v:version/boundary/districts. Returns all districts.
 Response
