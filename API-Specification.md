@@ -28,11 +28,11 @@ Response - `{'page': 1, 'total': 500, 'schools': [schools]}`
 - [ ] District
 - [ ] Block
 - [ ] Cluster 
-- [ ] Coordinates
-- [ ] Type
+- [X] Coordinates
+- [X] Type
 - [X] Management
 - [X] Category
-- [ ] Medium of Instruction
+- [X] Medium of Instruction
 - [ ] Gender
 - [ ] Address
 - [ ] Landmark
