@@ -23,28 +23,28 @@ Pagination - specify page number in the response.
 
 Response - `{'page': 1, 'total': 500, 'schools': [schools]}`
 
-  * KLP ID
-  * DISE Code
-  * District
-  * Block
-  * Cluster 
-  * Coordinates
-  * Type
-  * Management
-  * Category
-  * Medium of Instruction
-  * Gender
-  * Address
-  * Landmark
-  * Identifiers
-  * Buses
-  * Photos
-  * MLA Constituency
-  * MLA Details
-  * MP Constituency
-  * MP Details
-  * Ward
-  * Corporator Details
+- [X] KLP ID
+- [X] DISE Code
+- [ ] District
+- [ ] Block
+- [ ] Cluster 
+- [ ] Coordinates
+- [ ] Type
+- [X] Management
+- [X] Category
+- [ ] Medium of Instruction
+- [ ] Gender
+- [ ] Address
+- [ ] Landmark
+- [ ] Identifiers
+- [ ] Buses
+- [ ] Photos
+- [ ] MLA Constituency
+- [ ] MLA Details
+- [ ] MP Constituency
+- [ ] MP Details
+- [ ] Ward
+- [ ] Corporator Details
 
 ### 3. GET /api/v:version/schools/dise/:year. Returns all the DISE variables. Paginated 
 Query parameters
