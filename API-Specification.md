@@ -33,9 +33,9 @@ Response - `{'page': 1, 'total': 500, 'schools': [schools]}`
 - [X] Management
 - [X] Category
 - [X] Medium of Instruction
-- [ ] Gender
-- [ ] Address
-- [ ] Landmark
+- [X] Gender
+- [X] Address
+- [X] Landmark
 - [ ] Identifiers
 - [ ] Buses
 - [ ] Photos
