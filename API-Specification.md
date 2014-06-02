@@ -37,14 +37,14 @@ Response - `{'page': 1, 'total': 500, 'schools': [schools]}`
 - [X] Address
 - [X] Landmark
 - [X] Identifiers
-- [ ] Buses
-- [ ] Photos
-- [ ] MLA Constituency
-- [ ] MLA Details
-- [ ] MP Constituency
-- [ ] MP Details
-- [ ] Ward
-- [ ] Corporator Details
+- [X] Buses
+- [ ] Photos # url seems to be md5 of something
+- [X] MLA Constituency
+- [ ] MLA Details # what details
+- [X] MP Constituency
+- [ ] MP Details # what details
+- [X] Ward
+- [ ] Corporator Details # where to get it?
 
 ### 3. GET /api/v:version/schools/dise/:year. Returns all the DISE variables. Paginated 
 Query parameters
