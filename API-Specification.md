@@ -36,7 +36,7 @@ Response - `{'page': 1, 'total': 500, 'schools': [schools]}`
 - [X] Gender
 - [X] Address
 - [X] Landmark
-- [ ] Identifiers
+- [X] Identifiers
 - [ ] Buses
 - [ ] Photos
 - [ ] MLA Constituency
