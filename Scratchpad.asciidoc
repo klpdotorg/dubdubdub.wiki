@@ -16,6 +16,20 @@
     Number of Students # where to get this
     Mother Tongue Profile - "school_mt_tb": {"Urdu": 3, "Others": 0, "Tamil": 4, "Telugu": 2, "Kannada": 79} # from assesment?
 
+Mother tongue options
+
+    klpwww_ver4=# select * from tb_institution_agg where id=33707;
+      id   |     name     | bid  |  sex   |   mt    | num 
+    -------+--------------+------+--------+---------+-----
+     33707 | VIDHYANAGARA | 8789 | male   | kannada |   4
+     33707 | VIDHYANAGARA | 8789 | male   | urdu    |   1
+     33707 | VIDHYANAGARA | 8789 | male   | telugu  |   1
+     33707 | VIDHYANAGARA | 8789 | female | kannada |   7
+     33707 | VIDHYANAGARA | 8789 | female | urdu    |   1
+     33707 | VIDHYANAGARA | 8789 | female | tamil   |   1
+     33707 | VIDHYANAGARA | 8789 | female | telugu  |   3
+    (7 rows)
+
 7. GET /api/v:version/schools/school/:id/programmes. Return the following
 
     Assessments - "assessments": "Remedial_Math-Level2|2008|3|Akshara Foundation,English|2010|15|Akshara Foundation,Reading|2006|1|Akshara Foundation" - @meghaklp help us make sense of this please?
