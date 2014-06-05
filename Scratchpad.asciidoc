@@ -34,7 +34,7 @@ Mother tongue options
 
     Assessments - "assessments": "Remedial_Math-Level2|2008|3|Akshara Foundation,English|2010|15|Akshara Foundation,Reading|2006|1|Akshara Foundation" - @meghaklp help us make sense of this please?
 
-GET /api/v:version/schools/school/:id/finance. # where are these data
+8. GET /api/v:version/schools/school/:id/finance. # where are these data? A: DiseInfo
 
     School Grant (SG)
     Teacher Learning Material Grant (TLM)
@@ -46,7 +46,7 @@ GET /api/v:version/schools/school/:id/finance. # where are these data
     SG Recieved in DISE
     TLM Recieved in DISE
 
-Dise has sg_recd, sg_expnd, tlm_recd, tlm_expnd, ffs_recd, ffs_expnd
+ - Dise has `sg_recd, sg_expnd, tlm_recd, tlm_expnd, ffs_recd, ffs_expnd` but they are yearly. Specify year or send as param.
 
 9. GET /api/v:version/schools/school/:id/infrastructure
 
