@@ -152,6 +152,13 @@ matrix of data, not sure how to describe this)
    * Number of books in the library as per DISE (We don't show this
 today, but we could)
 
+Comment on code -
+
+`class Libinfra(BaseModel):`
+    `#QUESTION: should this be a OneToOneField?`
+    `school = models.ForeignKey('School', db_column='sid', primary_key=True)`
+  
+
 ## Boundary
 ### 1. GET /api/v:version/boundary/districts. Returns all districts.
 Response
