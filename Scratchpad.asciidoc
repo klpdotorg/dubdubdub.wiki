@@ -10,6 +10,7 @@
 
 6. GET /api/v:version/schools/school/:id/demographics. Return the following for a particular school
 
+    Academic year # of what?
     Number of Girls # where to get this
     Number of Boys # where to get this
     Number of Students # where to get this
