@@ -30,12 +30,14 @@ Stuff to do -
 ## CHANGES
 
 #### Step 1.
- * Click on the 'Volunteer Now' button on the Volunteer page. It takes you to the Map page with the Volunteer filter in the left pane (revise based on real estate). 
- * The map page picks up the user's current location and sets the view, if they allow it. Otherwise, set it to Bangalore.
-
+ * Click on the 'Volunteer Now' button on the Volunteer page. 
+ * Shows the modal with the location and date picker. Modal picks up location from the user or search box.
+ * Show the selection for Activity Type AND Partner. Click Next.
+ * It takes you to the Map page with the Volunteer filter in the left pane (revise based on real estate). Populated based on the filters from previous Modal. 
+ 
 #### Step 2.
  * The user plays around with the Volunteer filter. The map will continue to refresh the points based on the filters applied. (Like Foursquare or Airbnb).
- * The filter will include the following - A date picker, Activity type and, Partner.
+ * The filter will include the following - A date picker, Activity Type, Partner and Location search bar.
 
 #### Step 3.
  * The user clicks on a school marker, clicks on the  'Volunteer Here' button. 
