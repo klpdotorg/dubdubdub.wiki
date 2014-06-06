@@ -1,33 +1,31 @@
 2. GET /api/v:version/schools/info. Returns following for 50 schools. Paginated.
-
-    Photos # url seems to be md5 of something
-    MLA Constituency
-    MLA Details # what details
-    MP Constituency
-    MP Details # what details
-    Ward
-    Corporator Details # where to get it?
+  * Photos - Hash comes from tb_sys_images table in klpsys database. The pictures are saved in uploaded_images/school_pics_hash/. The hash is created using the content of the image and the school ID. Did some ImageMagik.
+  * [x] MLA Constituency 
+  * [x] MLA Details - comes from vw_electedrep_master.
+  * [ ] MP Constituency
+  * [ ] MP Details # what details
+  * [ ] Ward
+  * [ ] Corporator Details # where to get it?
 
 6. GET /api/v:version/schools/school/:id/demographics. Return the following for a particular school
-
-    Academic year # of what?
-    Number of Girls # where to get this
-    Number of Boys # where to get this
-    Number of Students # where to get this
-    Mother Tongue Profile - "school_mt_tb": {"Urdu": 3, "Others": 0, "Tamil": 4, "Telugu": 2, "Kannada": 79} # from assesment?
-
-Mother tongue options
+  * Academic year # of what?
+  * Number of Girls # where to get this
+  * Number of Boys # where to get this
+  * Number of Students # where to get this
+  * Mother Tongue Profile - "school_mt_tb": {"Urdu": 3, "Others": 0, "Tamil": 4, "Telugu": 2, "Kannada": 79} # from assesment?
+      * Mother tongue options
 
     klpwww_ver4=# select * from tb_institution_agg where id=33707;
-      id   |     name     | bid  |  sex   |   mt    | num 
-    -------+--------------+------+--------+---------+-----
-     33707 | VIDHYANAGARA | 8789 | male   | kannada |   4
-     33707 | VIDHYANAGARA | 8789 | male   | urdu    |   1
-     33707 | VIDHYANAGARA | 8789 | male   | telugu  |   1
-     33707 | VIDHYANAGARA | 8789 | female | kannada |   7
-     33707 | VIDHYANAGARA | 8789 | female | urdu    |   1
-     33707 | VIDHYANAGARA | 8789 | female | tamil   |   1
-     33707 | VIDHYANAGARA | 8789 | female | telugu  |   3
+
+   |   id   |     name     | bid  |  sex   |   mt    | num| 
+   |--------|--------------|------|--------|---------|----|
+   |  33707 | VIDHYANAGARA | 8789 | male   | kannada |   4|
+   |  33707 | VIDHYANAGARA | 8789 | male   | urdu    |   1|
+   |  33707 | VIDHYANAGARA | 8789 | male   | telugu  |   1|
+   |  33707 | VIDHYANAGARA | 8789 | female | kannada |   7|
+   |  33707 | VIDHYANAGARA | 8789 | female | urdu    |   1|
+   |  33707 | VIDHYANAGARA | 8789 | female | tamil   |   1|
+   |  33707 | VIDHYANAGARA | 8789 | female | telugu  |   3|
     (7 rows)
 
 7. GET /api/v:version/schools/school/:id/programmes. Return the following
