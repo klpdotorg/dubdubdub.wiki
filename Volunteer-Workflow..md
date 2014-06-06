@@ -1,11 +1,19 @@
 ### Step 1
 ![](https://www.evernote.com/shard/s287/sh/0aff9006-f8cb-4cb7-84ed-311082212428/bbc2687671a2532777f4a6431b491ff4/res/19350f31-319d-41a2-ad64-5469784ae74b/skitch.png?resizeSmall&width=832)
-* Select the location and date.
+
+Stuff to do - 
+  * Select the location and date.
+  * Location could be a **Neighborhood** or a **School**.
+  * The calendar will show availability based on the location.
+  * **FIXME:** Move location to the top and refresh the calendar based on it.
 
 ### Step 2
 ![](https://www.evernote.com/shard/s287/sh/f423310f-2cf8-419b-b218-1fd63fee3d61/fe53e6c973fbc11c412be3b811db0de9/res/72d890de-eb13-47b2-9845-59d972507e28/skitch.png?resizeSmall&width=832)
-* Select the type of activity.
-* Must be able to filter by Partner or Activity Type.
+  
+  * Activities are categorised based on the **Type** of the event or the **Partner**
+    * Type could be one of - Teaching Based, Activity Based, Skill Based.
+  * Select the type of activity.
+  * Must be able to filter by Partner or Activity Type.
 
 ### Step 3
 ![](https://www.evernote.com/shard/s287/sh/bd99e092-ed58-4831-8afe-613f20e4d412/69ce2a276dc4f492ba1c78da5e469f18/res/6a5acf7c-8da8-42db-9fb5-a1a4dff0f72b/skitch.png?resizeSmall&width=832)
