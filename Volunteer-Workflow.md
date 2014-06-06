@@ -15,6 +15,8 @@ Stuff to do -
   * Select the type of activity.
   * Must be able to filter by Partner or Activity Type.
 
+### Step 2.1
+
 ### Step 3
 ![](https://www.evernote.com/shard/s287/sh/bd99e092-ed58-4831-8afe-613f20e4d412/69ce2a276dc4f492ba1c78da5e469f18/res/6a5acf7c-8da8-42db-9fb5-a1a4dff0f72b/skitch.png?resizeSmall&width=832)
 * Check login. If logged in, fill up the details.
@@ -24,3 +26,20 @@ Stuff to do -
 ### Step 4
 ![](https://www.evernote.com/shard/s287/sh/88ad2f72-a453-48e3-8799-89413aaab0d9/f99925aa4fab3122f7a3be4903868fd1/res/4d21b106-94e1-4d8d-9a7d-ef25aa0a915a/skitch.png?resizeSmall&width=832)
 * Done and done.
+
+## CHANGES
+
+#### Step 1.
+ * Click on the 'Volunteer Now' on the Volunteer page takes you to the Map page with the Volunteer filter in the left pane (revise based on real estate). 
+ * The map page picks up the user's current location and sets the view, if they allow it. Otherwise, set it to Bangalore.
+
+#### Step 2.
+ * The user plays around with the Volunteer filter. The map will continue to refresh the points based on the filters applied. (Like Foursquare or Airbnb).
+
+#### Step 3.
+ * The user clicks on a school marker, clicks on the  'Volunteer Here' button. 
+ * This will popup the Sign-up Modal. 
+![](https://www.evernote.com/shard/s287/sh/bd99e092-ed58-4831-8afe-613f20e4d412/69ce2a276dc4f492ba1c78da5e469f18/res/6a5acf7c-8da8-42db-9fb5-a1a4dff0f72b/skitch.png?resizeSmall&width=832)
+ * Check login. If logged in, fill up the details.
+ * Have a small button/link saying 'Login' at the bottom. When clicked, show the login form.
+ * For sign-up, show the form with email and send them an email to confirm. This is a simple account creation process.
