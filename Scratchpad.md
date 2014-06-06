@@ -12,7 +12,7 @@
   * Number of Girls # where to get this
   * Number of Boys # where to get this
   * Number of Students # where to get this
-  * Mother Tongue Profile - "school_mt_tb": {"Urdu": 3, "Others": 0, "Tamil": 4, "Telugu": 2, "Kannada": 79} # from assesment?
+  * Mother Tongue Profile - ``` "school_mt_tb": {"Urdu": 3, "Others": 0, "Tamil": 4, "Telugu": 2, "Kannada": 79}``` # from assesment?
       * Mother tongue options
 
     klpwww_ver4=# select * from tb_institution_agg where id=33707;
