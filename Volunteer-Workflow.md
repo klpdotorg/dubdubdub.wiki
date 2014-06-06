@@ -10,7 +10,7 @@ Stuff to do -
 ### Step 2
 ![](https://www.evernote.com/shard/s287/sh/f423310f-2cf8-419b-b218-1fd63fee3d61/fe53e6c973fbc11c412be3b811db0de9/res/72d890de-eb13-47b2-9845-59d972507e28/skitch.png?resizeSmall&width=832)
   
-  * Activities are categorised based on the **Type** of the event or the **Partner**
+  * Activities are categorised based on the **Type** of the event AND the **Partner**
     * Type could be one of - Teaching Based, Activity Based, Skill Based.
   * Select the type of activity.
   * Must be able to filter by Partner or Activity Type.
