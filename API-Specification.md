@@ -60,7 +60,7 @@ Query parameters
 
 ### ~~5. GET /api/v:version/schools/bounds/:bounds. Return everything in 2 for all schools within the bounding box.~~
 
-### 6. GET /api/v:version/schools/school/:id/demographics. Return the following for a particular school
+### 6. GET /api/v:version/schools/school/:id/demographics. Return the following for a particular school. Optional Query Parameter: year. Defaults to the latest year in the database. 
   * Gender
   * Academic Year
   * Number of Girls
