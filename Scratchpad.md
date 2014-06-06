@@ -2,10 +2,10 @@
   * Photos - Hash comes from tb_sys_images table in klpsys database. The pictures are saved in uploaded_images/school_pics_hash/. The hash is created using the content of the image and the school ID. Did some ImageMagik.
   * [x] MLA Constituency 
   * [x] MLA Details - comes from vw_electedrep_master.
-  * [ ] MP Constituency
-  * [ ] MP Details # what details
-  * [ ] Ward
-  * [ ] Corporator Details # where to get it?
+  * [x] MP Constituency
+  * [x] MP Details - comes from vw_electedrep_master.
+  * [x] Ward
+  * [x] Corporator Details # where to get it?
 
 6. GET /api/v:version/schools/school/:id/demographics. Return the following for a particular school
   * Academic year # of what?
