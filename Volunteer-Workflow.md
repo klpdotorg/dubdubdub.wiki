@@ -18,7 +18,8 @@ Stuff to do -
 ### Step 3
 ![](https://www.evernote.com/shard/s287/sh/bd99e092-ed58-4831-8afe-613f20e4d412/69ce2a276dc4f492ba1c78da5e469f18/res/6a5acf7c-8da8-42db-9fb5-a1a4dff0f72b/skitch.png?resizeSmall&width=832)
 * Check login. If logged in, fill up the details.
-* Otherwise, prompt for login/create new account.
+* Have a small button/link saying 'Login' at the bottom. When clicked, show the login form.
+* For sign-up, show the form with email and send them an email to confirm. This is a simple account creation process.
 
 ### Step 4
 ![](https://www.evernote.com/shard/s287/sh/88ad2f72-a453-48e3-8799-89413aaab0d9/f99925aa4fab3122f7a3be4903868fd1/res/4d21b106-94e1-4d8d-9a7d-ef25aa0a915a/skitch.png?resizeSmall&width=832)
