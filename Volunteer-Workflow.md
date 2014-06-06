@@ -17,7 +17,7 @@ Stuff to do -
 
 ### Step 3
 ![](https://www.evernote.com/shard/s287/sh/bd99e092-ed58-4831-8afe-613f20e4d412/69ce2a276dc4f492ba1c78da5e469f18/res/6a5acf7c-8da8-42db-9fb5-a1a4dff0f72b/skitch.png?resizeSmall&width=832)
-* Check login?
+* Check login. If logged in, fill up the details.
 * Otherwise, prompt for login/create new account.
 
 ### Step 4
