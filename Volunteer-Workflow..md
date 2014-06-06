@@ -3,15 +3,15 @@
 * Select the location and date.
 
 ### Step 2
-http://note.io/UgBYm1
+![](https://www.evernote.com/shard/s287/sh/f423310f-2cf8-419b-b218-1fd63fee3d61/fe53e6c973fbc11c412be3b811db0de9/res/72d890de-eb13-47b2-9845-59d972507e28/skitch.png?resizeSmall&width=832)
 * Select the type of activity.
 * Must be able to filter by Partner or Activity Type.
 
 ### Step 3
-http://note.io/1mi3SEG
+![](https://www.evernote.com/shard/s287/sh/bd99e092-ed58-4831-8afe-613f20e4d412/69ce2a276dc4f492ba1c78da5e469f18/res/6a5acf7c-8da8-42db-9fb5-a1a4dff0f72b/skitch.png?resizeSmall&width=832)
 * Check login?
 * Otherwise, prompt for login/create new account.
 
 ### Step 4
-http://note.io/UgC25x
+![](https://www.evernote.com/shard/s287/sh/88ad2f72-a453-48e3-8799-89413aaab0d9/f99925aa4fab3122f7a3be4903868fd1/res/4d21b106-94e1-4d8d-9a7d-ef25aa0a915a/skitch.png?resizeSmall&width=832)
 * Done and done.
