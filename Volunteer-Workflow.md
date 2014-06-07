@@ -47,3 +47,8 @@ Stuff to do -
  * Check login. If logged in, fill up the details.
  * Have a small button/link saying 'Login' at the bottom. When clicked, show the login form.
  * For sign-up, show the form with email and send them an email to confirm. This is a simple account creation process.
+
+#### Difference between Volunteer Workflow and Direct Click on a School
+ * When using the workflow, since filters are already applied, you will only show the schools that fit the filter selected. 
+* When a user clicks the "Volunteer Now" button on a school marker with a filter set, we only show the volunteer activity that fits the chosen filter. The "Volunteer Here" button will inherit the choices made in the filter and show them to the user. All a user will do is to login/fill details. 
+* If the user is generally panning around the map and clicks the "Volunteer Here" button, you will show all activities at the school and they will need to go through the workflow to choose one. 
