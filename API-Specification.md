@@ -215,9 +215,9 @@ Query parameters
 ### 5. GET /api/v:version/geo/mp/:school_id - Returns the MP constituency.
 ### 6. GET /api/v:version/geo/mla/:school_id - Returns the MLA constituency.
 
-## Students
+~~## Students~~
 
-## Teachers
+~~## Teachers~~
 
 ## Programmes
 
