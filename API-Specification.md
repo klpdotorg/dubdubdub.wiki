@@ -7,11 +7,12 @@ We are sticking to how the [Twitter API](https://dev.twitter.com/docs/api/1.1) i
 Query parameters
    * format. Optional (CSV, GeoJSON). Default GeoJSON.
    * page. Optional. Default 1.
+   * per_page. Optional. Default 50. If 0, fetches all.
    * bbox. Optional.
 
 Pagination - specify page number in the response.
 
-Response - `{'page': 1, 'total': 500, 'schools': [schools]}`
+Response - `{'page': 1, 'count': 500, 'next': 'url', 'previous': 'url, 'features': [schools]}`
 
 ### 2. GET /api/v:version/schools/info. Returns following for 50 schools. Paginated.
 Query parameters
