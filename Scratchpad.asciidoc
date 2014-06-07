@@ -103,3 +103,10 @@
     class Libinfra(BaseModel):
         #QUESTION: should this be a OneToOneField?
         school = models.ForeignKey('School', db_column='sid', primary_key=True)
+
+
+Extra notes:
+  School status field means:
+    2 = active, 1 = inactive, 0 = to be deleted
+  To mark DELETE schools as deleted:
+    School.objects.filter(name__icontains='DELETE').update(status=0)
