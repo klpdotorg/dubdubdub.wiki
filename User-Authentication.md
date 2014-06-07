@@ -1,4 +1,5 @@
-This is how it should work - 
+This is how it should work -
+ 
 1. Get the Name, Email, Phone and PIN Code.
 2. Validate everything for syntax. 
 3. Verify email with URL
