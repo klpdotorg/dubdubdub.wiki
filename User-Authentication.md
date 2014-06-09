@@ -13,7 +13,16 @@ This is how it should work -
 ### Volunteer
 1. Needs verification
 2. Can volunteer for schools
-3. Store information of what they have volunteered for
+3. Store information of what/where/when they have volunteered for
+4. Whether they have been sent a pre-event and post-event email.
+5. Whether they have submitted a SYS? (Too hard?)
+
+### Donor
+1. Needs verification
+2. Can donate to schools
+3. Store information of what/where/when they have donated
+4. Confirm whether they have donated?
+5. Whether they have submitted a SYS? (Too hard?)
 
 ### Organization Manager
 1. Is associated with an organization
