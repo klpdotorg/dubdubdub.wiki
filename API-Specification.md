@@ -229,6 +229,32 @@ Query parameters
 1. New users
 2. Profiles
 3. Login, Logout.
+4. Resend email verification
+5. Resend SMS PIN
+6. Verify PIN 
+7. Verify Email (with url like /verify/<token> )
+
+## Volunteer / Donate
+
+### For Organization Managers:
+1. List Volunteer Requests for own Organization.
+2. List Donation Requests for own Organization.
+3. Add Volunteer Request
+4. Add Donation Request
+5. Edit Volunteer Request
+6. Edit Donation Request
+7. Delete Volunteer Request
+8. Delete Donation Request
+9. List Signed-up Volunteers.
+10. List Signed-up Donators
+11. Change "status" of User for a Volunteer Request (mark completed, etc.)
+12. Change "status" of User for Donation Request
+
+### For users:
+1. Sign up for Volunteer Request
+2. Sign up to Donate for Donation Request
+3. See Volunteer Requests signed up for
+4. See Donations signed up for
 
 ## Reports.
 1. Fetch reports based on hierarchy
