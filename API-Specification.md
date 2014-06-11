@@ -27,8 +27,7 @@ Response - `{'page': 1, 'total': 500, 'schools': [schools]}`
 - [X] KLP ID
 - [X] DISE Code
 - [X] District
-- [X] Block or Project
-- [X] Cluster or circle
+- [X] 'admin1/2/3': {'id':<number>, 'name':<string>, 'type':<'district'/'block/project'/'cluster/circle'>}
 - [X] Coordinates
 - [X] Type
 - [X] Management
