@@ -9,7 +9,8 @@ Query parameters
    * page. Optional. Default 1.
    * per_page. Optional. Default 50. If 0, fetches all.
    * bbox. Optional.
-   * type. Optional. 'all', 'schools', 'preschools'. Default is 'all'. 
+   * type. Optional. 'all', 'schools', 'preschools'. Default is 'all'.
+   * admin1=<id> or admin2=<id> or admin3=<id>. Optional.  
 
 Pagination - specify page number in the response.
 
@@ -21,6 +22,7 @@ Query parameters
    * page. Optional. Default 1.
    * bbox. Optional
    * type. Optional. 'all', 'schools', 'preschools'. Default is 'all'. 
+   * admin1=<id> or admin2=<id> or admin3=<id>. Optional.  
 
 Pagination - specify page number in the response.
 
