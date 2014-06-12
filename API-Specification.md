@@ -55,6 +55,7 @@ Query parameters
    * format. Optional (CSV, JSON). Default JSON.
    * page. Optional. Default 1.
    * bbox. Optional
+   * admin1=<id> or admin2=<id> or admin3=<id>. Optional.  
 
 Pagination - specify page number in the response.
 
