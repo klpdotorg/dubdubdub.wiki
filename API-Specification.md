@@ -155,55 +155,66 @@ matrix of data, not sure how to describe this)
 today, but we could)  
 
 ## Boundary
-### 1. GET /api/v:version/boundary/districts. Returns all districts.
+### 1. GET /api/v:version/boundary/admin1. Returns all admin1 boundaries.
+Query Parameters
+  * format. Optional (CSV, GeoJSON). Default GeoJSON.
+  * type. Optional. 'all', 'schools', 'preschools'. Default is 'all'. 
+
 Response
   * Boundary ID.
   * Boundary Name.
   * Type. (either 'preschool' or 'school')
 
-Query parameters
-   * format. Optional (CSV, GeoJSON). Default GeoJSON.
-
-### 2. GET /api/v:version/boundary/districts/:id/blocks. Returns all blocks in the district.
-Response
-  * Boundary ID.
-  * Boundary Name.
-
-Query parameters
-   * format. Optional (CSV, GeoJSON). Default GeoJSON.
-
-### 3. GET /api/v:version/boundary/districts/:id/clusters. Returns all clusters in the district.
-Response
-  * Boundary ID.
-  * Boundary Name.
-
-Query parameters
+### 2. GET /api/v:version/boundary/admin1/:id/admin2. Returns all blocks in the district.
+Query Parameters
   * format. Optional (CSV, GeoJSON). Default GeoJSON.
+  * type. Optional. 'all', 'schools', 'preschools'. Default is 'all'. 
 
-### 4. GET /api/v:version/boundary/blocks. Returns all blocks.
 Response
   * Boundary ID.
   * Boundary Name.
+  * Type. (either 'preschool' or 'school')
 
-Query parameters
+### 3. GET /api/v:version/boundary/admin1/:id/admin3. Returns all clusters in the district.
+Query Parameters
   * format. Optional (CSV, GeoJSON). Default GeoJSON.
+  * type. Optional. 'all', 'schools', 'preschools'. Default is 'all'. 
 
-### 5. GET /api/v:version/boundary/blocks/:id/clusters. Returns all clusters in the block
 Response
   * Boundary ID.
   * Boundary Name.
+  * Type. (either 'preschool' or 'school')
 
-Query parameters
+### 4. GET /api/v:version/boundary/admin2. Returns all blocks.
+Query Parameters
   * format. Optional (CSV, GeoJSON). Default GeoJSON.
+  * type. Optional. 'all', 'schools', 'preschools'. Default is 'all'. 
 
-### 6. GET /api/v:version/boundary/clusters. Returns all clusters.
 Response
   * Boundary ID.
   * Boundary Name.
+  * Type. (either 'preschool' or 'school')
 
-Query parameters
+### 5. GET /api/v:version/boundary/admin2/:id/admin3. Returns all clusters in the block
+Query Parameters
   * format. Optional (CSV, GeoJSON). Default GeoJSON.
- 
+  * type. Optional. 'all', 'schools', 'preschools'. Default is 'all'. 
+
+Response
+  * Boundary ID.
+  * Boundary Name.
+  * Type. (either 'preschool' or 'school')
+
+### 6. GET /api/v:version/boundary/admin3. Returns all clusters.
+Query Parameters
+  * format. Optional (CSV, GeoJSON). Default GeoJSON.
+  * type. Optional. 'all', 'schools', 'preschools'. Default is 'all'. 
+
+Response
+  * Boundary ID.
+  * Boundary Name.
+  * Type. (either 'preschool' or 'school')
+
 ## Geo.
 Query parameters
   * geometry. Optional (yes, no). Default no. Specifies if the geometry (point, line, polygon) should be returned.
