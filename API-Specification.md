@@ -68,16 +68,16 @@ Query parameters
 ### 6. GET /api/v:version/schools/school/:id/demographics. Return the following for a particular school. Optional Query Parameter: year. Defaults to the latest year in the database. 
 
 - [X] Gender
-- [ ] Academic Year
+- [X] Academic Year
 - [X] Number of Girls
 - [X] Number of Boys
-- [ ] Number of Students
+- [ ] Number of Students # can be calculated
 - [X] Number of Girls in DISE
 - [X] Number of Boys in DISE
-- [ ] Number of Students in DISE
-- [ ] Medium of Instruction
+- [ ] Number of Students in DISE # can be calculated
+- [X] Medium of Instruction
 - [X] Managemennt
-- [ ] Mother Tongue Profile - "school_mt_tb": {"Urdu": 3, "Others": 0, "Tamil": 4, "Telugu": 2, "Kannada": 79}
+- [X] Mother Tongue Profile - "school_mt_tb": {"Urdu": 3, "Others": 0, "Tamil": 4, "Telugu": 2, "Kannada": 79}
 
 
 ### 7. GET /api/v:version/schools/school/:id/programmes. Return the following
