@@ -66,17 +66,19 @@ Query parameters
 ### ~~5. GET /api/v:version/schools/bounds/:bounds. Return everything in 2 for all schools within the bounding box.~~
 
 ### 6. GET /api/v:version/schools/school/:id/demographics. Return the following for a particular school. Optional Query Parameter: year. Defaults to the latest year in the database. 
-  * Gender
-  * Academic Year
-  * Number of Girls
-  * Number of Boys
-  * Number of Students
-  * Number of Girls in DISE
-  * Number of Boys in DISE
-  * Number of Students in DISE
-  * Medium of Instruction
-  * Managemennt
-  * Mother Tongue Profile - "school_mt_tb": {"Urdu": 3, "Others": 0, "Tamil": 4, "Telugu": 2, "Kannada": 79}
+
+- [X] Gender
+- [ ] Academic Year
+- [X] Number of Girls
+- [X] Number of Boys
+- [ ] Number of Students
+- [X] Number of Girls in DISE
+- [X] Number of Boys in DISE
+- [ ] Number of Students in DISE
+- [ ] Medium of Instruction
+- [X] Managemennt
+- [ ] Mother Tongue Profile - "school_mt_tb": {"Urdu": 3, "Others": 0, "Tamil": 4, "Telugu": 2, "Kannada": 79}
+
 
 ### 7. GET /api/v:version/schools/school/:id/programmes. Return the following
   * Assessments - "assessments": "Remedial_Math-Level2|2008|3|Akshara Foundation,English|2010|15|Akshara Foundation,Reading|2006|1|Akshara Foundation" - @meghaklp help us make sense of this please? 
