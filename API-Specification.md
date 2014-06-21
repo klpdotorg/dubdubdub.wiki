@@ -223,12 +223,12 @@ Query parameters
   * geometry. Optional (yes, no). Default no. Specifies if the geometry (point, line, polygon) should be returned.
   * format. Optional (CSV, GeoJSON). If geometry=yes, return GeoJSON. Default JSON.
 
-### 1. GET /api/v:version/geo/district/:school_id - Returns the district where school belongs.
-### 2. GET /api/v:version/geo/block/:school_id - Returns the block where school belong. 
-### 3. GET /api/v:version/geo/cluster/:school_id - Returns the cluster where school belong. 
-### 4. GET /api/v:version/geo/pin/:school_id - Returns the pincode where school belong. 
-### 5. GET /api/v:version/geo/mp/:school_id - Returns the MP constituency.
-### 6. GET /api/v:version/geo/mla/:school_id - Returns the MLA constituency.
+### 1. GET /api/v:version/geo/admin1/:school_id - Returns the district where school belongs.
+### 2. GET /api/v:version/geo/admin2/:school_id - Returns the block where school belong. 
+### 3. GET /api/v:version/geo/admin3/:school_id - Returns the cluster where school belong. 
+### 4. GET /api/v:version/geo/pincode/:school_id - Returns the pincode where school belong. 
+### 5. GET /api/v:version/geo/parliament/:school_id - Returns the MP constituency.
+### 6. GET /api/v:version/geo/assembly/:school_id - Returns the MLA constituency.
 
 ~~## Students~~
 
