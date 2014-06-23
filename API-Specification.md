@@ -243,13 +243,27 @@ Query parameters
 ## Share Your Story
 
 ## Users.
-1. New users
-2. Profiles
-3. Login, Logout.
-4. Resend email verification
-5. Resend SMS PIN
-6. Verify PIN 
-7. Verify Email (with url like /verify/<token> )
+
+### POST /user/users : Creates a new user
+
+### GET /user/users : lists users (only for admin)
+
+### GET /user/profile : gets user's own profile
+
+### PATCH /user/profile : edit profile
+
+### POST /user/signin : Login
+
+### POST /user/signout : Logout
+
+### GET /user/resend_verification : Re-send email verification
+
+### GET /user/resend_pin : Re-send SMS PIN
+
+### POST /user/verify_pin : post SMS PIN for verification
+
+### Separate view for verify email (not part of API)
+
 
 ## Volunteer / Donate
 
