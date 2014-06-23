@@ -244,25 +244,25 @@ Query parameters
 
 ## Users.
 
-### POST /user/users : Creates a new user
+### 1. POST /user/users : Creates a new user
 
-### GET /user/users : lists users (only for admin)
+### 2. GET /user/users : lists users (only for admin)
 
-### GET /user/profile : gets user's own profile
+### 3. GET /user/profile : gets user's own profile
 
-### PATCH /user/profile : edit profile
+### 4. PATCH /user/profile : edit profile
 
-### POST /user/signin : Login
+### 5. POST /user/signin : Login
 
-### POST /user/signout : Logout
+### 6. POST /user/signout : Logout
 
-### GET /user/resend_verification : Re-send email verification
+### 7. GET /user/resend_verification : Re-send email verification
 
-### GET /user/resend_pin : Re-send SMS PIN
+### 8. GET /user/resend_pin : Re-send SMS PIN
 
-### POST /user/verify_pin : post SMS PIN for verification
+### 9. POST /user/verify_pin : post SMS PIN for verification
 
-### Separate view for verify email (not part of API)
+### 10. Separate view for verify email (not part of API)
 
 
 ## Volunteer / Donate
