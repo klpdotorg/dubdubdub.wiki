@@ -5,7 +5,7 @@ Story, Question, Answer, Source, Images, Group
 
 Story { ID, User_Id, school_id, group_id, verified_flag}
 
-Question_type(multi-select, single-select, text, boolean, etc.)}
+Question_type {multi-select, single-select, text, boolean, etc.}
 
 Answer {Story_id, ques_id, Actual_ans}
 
