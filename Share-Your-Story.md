@@ -3,7 +3,7 @@
 We have 6 entities
 Story, Question, Answer, Source, Images, Group
 
-Story {ID, User_Id, school_id, group_id, verified_flag}
+Story {ID, User_Id nullable, school_id, group_id, verified_flag}
 
 Question_type {multi-select, single-select, text, boolean, etc.}
 
