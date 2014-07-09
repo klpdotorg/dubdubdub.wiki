@@ -3,14 +3,16 @@
 We have 6 entities
 Story, Question, Answer, Source, Images, Group
 
-Story { ID, User_Id, school_id}
+Story { ID, User_Id, school_id, group_id, verified_flag}
 
-Display_type(radio, text, input, select)}
+Question_type(multi-select, single-select, text, boolean, etc.)}
 
 Answer {Story_id, ques_id, Actual_ans}
 
 Images {Story_id, Image_name,verified_flag}
 
-Question{ID, Desc, group/form, version, data type, display type, options-nullable, is_active} And source (IVRS,Web, etc?)
+Question{ID, Desc, data type, question type, options-nullable, is_active}
 
-Group {ID, Array_of_question_id, Version_ID}
+Group {ID, Version_ID, source, questions (many-to-many)}
+
+Sources {ID, name}
