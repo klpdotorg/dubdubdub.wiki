@@ -48,6 +48,9 @@ Response - `{'page': 1, 'total': 500, 'schools': [schools]}`
 - [X] MP Constituency
 - [ ] MP Details # what details
 - [X] Ward
+- [ ] Number of Boys
+- [ ] Number of Girls
+- [ ] Facilities - Computers, Library, Volunteer, Playground.
 - [ ] Corporator Details # where to get it?
 
 ### 3. GET /api/v:version/schools/dise/:year. Returns all the DISE variables. Paginated 
