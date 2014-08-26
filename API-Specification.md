@@ -223,6 +223,45 @@ Response
   * Boundary Name.
   * Type. (either 'preschool' or 'school')
 
+
+### 7. GET /api/v:version/boundary/admin/:id. Returns the specific boundary (either admin1, 2 or 3).
+Query Parameters
+  * format. Optional (CSV, GeoJSON). Default GeoJSON.
+  * geometry. yes or no.
+
+Response
+  * Boundary ID.
+  * Boundary Name.
+  * Type. (either 'preschool' or 'school')
+
+
+### 8. GET /api/v:version/boundary/parliament/:id. Returns the specific boundary (either admin1, 2 or 3).
+Query Parameters
+  * format. Optional (CSV, GeoJSON). Default GeoJSON.
+  * geometry. yes or no.
+
+Response
+  * Parliament ID.
+  * Parliament Name.
+
+### 9. GET /api/v:version/boundary/assembly/:id. Returns the specific boundary (either admin1, 2 or 3).
+Query Parameters
+  * format. Optional (CSV, GeoJSON). Default GeoJSON.
+  * geometry. yes or no.
+
+Response
+  * Assembly ID.
+  * Assembly Name.
+
+### 9. GET /api/v:version/boundary/pincode/:id. Returns the specific boundary (either admin1, 2 or 3).
+Query Parameters
+  * format. Optional (CSV, GeoJSON). Default GeoJSON.
+  * geometry. yes or no.
+
+Response
+  * Pincode ID.
+  * Pincode.
+
 ## Geo.
 Query parameters
   * geometry. Optional (yes, no). Default no. Specifies if the geometry (point, line, polygon) should be returned.
