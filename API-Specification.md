@@ -284,15 +284,15 @@ Query parameters
 
 ## Share Your Story
 
-### 1. POST /api/v:version/stories/questions - Returns a new story with ID and all the questions.
+### 1. GET /api/v:version/stories/:school_id/questions - Returns all the questions for that specific type of school.
 Query parameters
-  * source. (web, ivrs, csv, mobile). Default web.
-  * school. School ID for the story.
+  * source. (web, ivrs, csv, mobile). Optional. Default web.
 
-### 2. PUT /api/v:version/stories/:id/answers - Send a JSON with question ID and answers.
+### 2. POST /api/v:version/stories/:school/answers - Send a JSON with question ID and answers. Return the story object.
 ### 3. GET /api/v:version/stories/  - Return the total number of stories, comments of each story if available for the school ID.
 Query parameters
   * school. School ID for the story.
+  * verified. Values - True, False. If this parameter is not mentioned, the API will return all the stories for that school.
 
 ### 4. GET /api/v:version/stories/verify - Return all the stories that are not verified.
 ### 5. POST /api/v:version/stories/:id/verify - Set the story as verified.
