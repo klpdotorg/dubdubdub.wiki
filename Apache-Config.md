@@ -1,0 +1,1 @@
+WSGIDaemonProcess dubdubdub user=dubdubdub group=dubdubdub python-path=/var/www/dubdubdub:/var/www/dubdubdub/apps:/home/dubdubdub/dubdubdub/lib/python2.7/site-packages
