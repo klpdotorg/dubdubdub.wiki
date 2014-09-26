@@ -1,1 +1,1 @@
-1. [API Specifications](https://github.com/klpdotorg/dubdubdub/wiki/API-Specification.)
+1. [API Specifications](https://github.com/klpdotorg/dubdubdub/wiki/API-Specification)
