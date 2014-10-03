@@ -1,8 +1,11 @@
 Things to be done before we can deploy:
 
 - [ ] Make a release tag and merge develop into master (Sanjay)  
-- [ ] Move databases to production server (Bibhas)  
-- [ ] Add new SYS stuff to production server (Sajjad)
+- [ ] Prepare Database. (Sajjad)
+    * Clone current DB.
+    * Create SYS views.
+    * Run SYS migrate script.
+    * Run migration
 - [ ] Remove testing data from db (mostly Users, test Volunteer Activities, etc) (Sanjay)
 - [ ] Setup user for app, check-out code on server
 - [ ] Create local_settings.py on server with settings for prod
