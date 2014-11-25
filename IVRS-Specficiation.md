@@ -11,9 +11,9 @@ trends. The dashboard will be accessible online and hosted on E2E cloud. The IVR
 a database and the data updates on a daily basis. 
 
 ## Data Sets
-1Data set 1 - School list
-1Data set 2 - IVRS Questions 
-1Data set 3 - IVRS Response List
+* Data set 1 - School list
+* Data set 2 - IVRS Questions 
+* Data set 3 - IVRS Response List
 See https://www.dropbox.com/s/g6qecjis1b1z6xu/Screenshot%202014-11-25%2018.52.45.png?dl=0
 
 ## Assumptions
@@ -27,9 +27,9 @@ www.pykih.com Page 2 of 4 Pykih Data Viz.
 
 First Proposed: See https://www.dropbox.com/s/ve50b38capno0xu/Screenshot%202014-11-25%2018.53.08.png?dl=0
 Later options: 
-1 https://www.dropbox.com/s/cfuc3w7lj9m8vrc/klp%20design1.png?dl=0
-2 https://www.dropbox.com/s/886wtgmecj4qjip/klp%20design2.png?dl=0
-3 https://www.dropbox.com/s/mhsn9mq0io8ab0m/klp%20design3.png?dl=0
+* https://www.dropbox.com/s/cfuc3w7lj9m8vrc/klp%20design1.png?dl=0
+* https://www.dropbox.com/s/886wtgmecj4qjip/klp%20design2.png?dl=0
+* https://www.dropbox.com/s/mhsn9mq0io8ab0m/klp%20design3.png?dl=0
 There are two pages. One dedicated to pre-schools and another dedicated to schools. This is needed because the questions, school types and geo-hierarchy are completely different for both.
 
 ### Trends of number of responses
@@ -37,8 +37,7 @@ Next, we are focusing on number of responses coming in. So we show three things:
 * Number of responses arrived yesterday
 * Number of responses arrived in last week / month 
 * A column chart showing trend of number of responses across month-year
-The column chart is selectable i.e. to get responses from between Mar 2013 to June 2013, simply 
-drag and select the bars within that date range.
+* The column chart is selectable i.e. to get responses from between Mar 2013 to June 2013, simply  drag and select the bars within that date range.
 
 ### Geographic Filtering
 Next, you have a Karnataka revenue district map showing density of schools. On clicking a district, 
@@ -52,7 +51,7 @@ Each of the elements are inter-connected to allow for visual querying and data d
 * District selection through Map
 * Month/Year selection through Column Chart
 * Answer selection through pie chart
-The school name can be selected via a drop-down. 
+* The school name can be selected via a drop-down. 
 
 ## Technology to be used
 * HTML, CSS, JS
@@ -64,8 +63,8 @@ The school name can be selected via a drop-down.
 
 # Current Specification
 
-1 Need to integrate this app with the main KLP application as it needs to be a part of it and not independent. 
-1 It also needs to use the KLP APIs to read and write data and store IVRS call data in to the SYS DB.
+* Need to integrate this app with the main KLP application as it needs to be a part of it and not independent. 
+* It also needs to use the KLP APIs to read and write data and store IVRS call data in to the SYS DB.
 
 ## Ingredients
 
@@ -86,6 +85,5 @@ Ideally, we will store this in the KLPWWW SYS DB. IVRS as a source already exist
 Remember that these will not have a name of a submitter. Just a mobile number. The date/time of the call is the timestamp for the story too. I don't know what implications this has for the API use. 
 
 ### Using the Data
-
 Of course, we need to use this data to re-create the dashboard type view that exists. However, since we are storing it in the SYS DB, it'd be nice if these showed up both on the homepage in that Recent Stories/Shared Stories section (albeit with no name and the mobile number shown or we need to create a dummy user for such stories or reuse the Team KLP one) and on the individual SYS pages of each institution. I assume the SYS API will need to be re-done to include this data. Is it possible to show the data source of each SYS too on the SYS page for each school? 
 
