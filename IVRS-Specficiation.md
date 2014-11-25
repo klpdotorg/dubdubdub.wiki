@@ -11,9 +11,9 @@ trends. The dashboard will be accessible online and hosted on E2E cloud. The IVR
 a database and the data updates on a daily basis. 
 
 ## Data Sets
-1 Data set 1 - School list
-2 Data set 2 - IVRS Questions 
-3 Data set 3 - IVRS Response List
+1Data set 1 - School list
+2Data set 2 - IVRS Questions 
+3Data set 3 - IVRS Response List
 See https://www.dropbox.com/s/g6qecjis1b1z6xu/Screenshot%202014-11-25%2018.52.45.png?dl=0
 
 ## Assumptions
