@@ -86,3 +86,12 @@ Remember that these will not have a name of a submitter. Just a mobile number. T
 ### Using the Data
 Of course, we need to use this data to re-create the dashboard type view that exists. However, since we are storing it in the SYS DB, it'd be nice if these showed up both on the homepage in that Recent Stories/Shared Stories section (albeit with no name and the mobile number shown or we need to create a dummy user for such stories or reuse the Team KLP one) and on the individual SYS pages of each institution. I assume the SYS API will need to be re-done to include this data. Is it possible to show the data source of each SYS too on the SYS page for each school? 
 
+## Approach
+1. As part of the dubdubdub stories app, we will write a management command to hit the API and populate the database tables. Note the details - if the API is not responding, fail gracefully. Make sure that the previous data is retained.
+2. Extend the [Story API.](https://github.com/klpdotorg/dubdubdub/wiki/API-Specification#share-your-story) to do the following -
+  * Get Stories by the type of source - ivrs, web,csv, mobile.
+  * Modify [this endpoint](https://github.com/klpdotorg/dubdubdub/wiki/API-Specification#3-get-apivversionstories----return-the-total-number-of-stories-comments-of-each-story-if-available-for-the-school-id) to take the following filters - 
+    * source
+    * district, block or circle, cluster or project (aggregated.)
+  * Add another endpoint to aggregate answers for each questions, with the above filters. Like
+    * /api/v1/stories/answers/q:id/
