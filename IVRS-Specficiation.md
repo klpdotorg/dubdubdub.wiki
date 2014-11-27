@@ -20,8 +20,7 @@ See https://www.dropbox.com/s/g6qecjis1b1z6xu/Screenshot%202014-11-25%2018.52.45
 The hierarchy of schools is Cluster -> Block -> School. The hierarchy of preschools is Circle -> Project -> Preschool. An IVRS survey is considered complete only if more than three or more questions are answered. Incomplete responses should not be shown in dashboard. Each survey has 6 questions.
 
 ## Existing Solution
-Pykih will write a Ruby on Rails based dashboard. This Rails app will read the data from client’s  database, OLAP model the data in a new database and then expose the data to front-end via APIs.  A nightly cron job will OLAP model 
-www.pykih.com Page 2 of 4 Pykih Data Viz.
+Pykih will write a Ruby on Rails based dashboard. This Rails app will read the data from client’s  database, OLAP model the data in a new database and then expose the data to front-end via APIs.  A nightly cron job will refresh the OLAP model. 
 
 ## How does it look?
 
