@@ -15,6 +15,18 @@ For each Boundary, we need:
   - Library data aggregated to boundary
   - Mid-day meal data aggregated to boundary
 
+These aggregations are required for all "Boundaries" as well as Assembly, Parliament and Postal boundaries.
+
+Implementation possibilities:
+
+ - Create separate models for BoundaryAggregation, AssemblyAggregation, PostalAggregation with OneToOne mappings to Boundary, Assembly, Postal respectively. They can probably inherit from an abstract BaseAggregation model or so.
+
+ - Add the aggregation data fields to the existing Boundary, Assembly and Postal models.
+
+ - Create an Aggregation model to store all the aggregations with generic foreign keys to either Boundary, Assembly or Postal.
+
+(this gets a bit more complex as the Library data aggregations, etc. would need separate models) - I'm in favour of just having separate models, but that also creates lots of new tables. Would love to hear opinions.
+
 
 ## Assessments
 
