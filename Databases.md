@@ -22,4 +22,6 @@
 
  - **libreading** : Data about book borrowing, etc. (?)
 
+ - **spatial** : Spatial data for elected rep boundaries
+
  - **dubdubdub** / **klpwww_ver4** : Main DB that holds data of Django app + materialized views to other DBs. This is the DB that we query from the django app. In the old vagrant box, was called klpwww_ver4, now should be called "dubdubdub"
