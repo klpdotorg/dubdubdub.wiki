@@ -1,3 +1,6 @@
+## Common
+ - Create `TimestampedBaseModel` with fields `created_by`, `updated_at` and inherit from it for *all* the models
+
 ## Stories
  - `Question` model has 2 weird fields called `data_type` and `qid`.
  - `Question` and `QuestionType` relationship. Fix confusion between radio/checkbox. Find better ways to save Yes/No.
