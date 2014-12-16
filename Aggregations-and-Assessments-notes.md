@@ -17,6 +17,11 @@ For each Boundary, we need:
 
 These aggregations are required for all "Boundaries" as well as Assembly, Parliament and Postal boundaries.
 
+Questions:
+  - what exactly do we need with library and mdm data?
+  - Total students per language -- how to handle? JSON field.
+
+
 #### Implementation possibilities:
 
  - Create separate models for BoundaryAggregation, AssemblyAggregation, PostalAggregation with OneToOne mappings to Boundary, Assembly, Postal respectively. They can probably inherit from an abstract BaseAggregation model or so.
@@ -41,3 +46,6 @@ For each assessment:
   - generate aggregations for these calculated values per school, by gender / mt and per boundary
 
   
+Questions:
+  - go through complications between grades and numeric marks
+  - what all vectors do we need assessment aggregations by? i.e. by gender, by moi, etc.. ?
