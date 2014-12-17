@@ -95,3 +95,10 @@ Of course, we need to use this data to re-create the dashboard type view that ex
     * district, block or circle, cluster or project (aggregated.)
   * Add another endpoint to aggregate answers for each questions, with the above filters. Like
     * /api/v1/stories/answers/q:id/
+
+1. Create a  /stories/meta?source&district&block
+returns total responses, array of responses for month
+numbers by school type (preschool, school)
+counts for every answers for every questions.
+
+2. Modify /stories?source&verified&school&admin1&admin2&admin3
