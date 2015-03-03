@@ -27,8 +27,8 @@ https://github.com/klpdotorg/dubdubdub/wiki/API-Specification#8-get-apivversionb
 
 ### 1. GET /api/v:version/stories/boundary/admin1/:id/ the specific boundary (either admin1, 2 or 3, parliament, assembly, ward, pincode).
 Query parameters
-   * source. Optional ('all','ivrs','community','website'). Default 'all'
-   * type. Optional ('all', 'schools', 'preschools'). Default is 'all'.
+   * source. Optional ('all','ivrs','community','website'). Default is 'all'.
+   * type. Optional ('schools', 'preschools'). Default is 'schools'.
 
 Response 
    * Count of stories per source
@@ -37,6 +37,7 @@ Response
    * Respondent types and break up
 
 JSON
+
 `{'count_stories': ['school':['ivrs':500,'community':300,'website':200]],'preschool':['ivrs':200,'community':100,'website':50]],`
 
 `'count_total_schools': ['school':1000,'preschool':500],`
@@ -44,3 +45,37 @@ JSON
 `'count_schools_with_stories': ['school':['ivrs':500,'community':300,'website':200]],'preschool':['ivrs':200,'community':100,'website':50]],`
 
 `'respondents':['school':['parents':400,'teachers':300,'community':150,'staff':150], 'preschool':['parents':100,'teachers':100,'community':150,'staff':0]]}`
+
+### 2. GET /api/v:version/stories/boundary/admin1/:id/ the specific boundary (either admin1, 2 or 3, parliament, assembly, ward, pincode).
+Query parameters
+   * source. Optional ('all','ivrs','community','website'). Default is 'all'.
+   * type. Optional ('schools', 'preschools'). Default is 'schools'.
+   * summary. Optional (true, false). Default is true.
+
+Response 
+   * Aggregated answer response
+   * Question
+   * Question_type - boolean/multival/descriptive
+   * Respondant - staff/parent/community/teacher
+
+JSON
+
+`{'answers'['ivrs':['q1':['boolean',['staff':['yes':44,'no:56]]],'q2':['multival',['staff':['A':34,'B':31,'C':35]]]],`
+
+`'website': ['q1':['boolean',['volunteer':['yes':44,'no:56]]],'q2':['boolean',['volunteer':['yes':54,'no:46]]]],`
+
+`'community':['Teacher Concerns?':['multival',['teacher':['TLM':40,'HM':20]]],'Parent Concerns?':['multival',['parent':['Infra':40,'HM':20]]],'Involvement':['multival',['teacher':['A':40,'B':50,'C':10],'parent':['A':20,'B':60,'C':20]]]] `
+
+`'common':['q1':['boolean',['staff':['yes':44,'no:56]]],'q2':['multival',['staff':['A':34,'B':31,'C':35]]]]}`
+
+
+### 3. GET /api/v:version/stories/boundary/admin1/:id/callvolume the specific boundary (either admin1, 2 or 3, parliament, assembly, ward, pincode).
+Query Parameters
+   * academic year
+
+Response 
+   * Volume by month
+
+JSON
+`{'volumes':['Jan':200,'Feb:300,'Mar':400...]}`
+
