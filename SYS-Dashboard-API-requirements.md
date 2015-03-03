@@ -67,7 +67,11 @@ JSON
 
 `'website': ['q1':['boolean',['volunteer':['yes':44,'no:56]]],'q2':['boolean',['volunteer':['yes':54,'no:46]]]],`
 
-`'community':['Teacher Concerns?':['multival',['teacher':['TLM':40,'HM':20]]],'Parent Concerns?':['multival',['parent':['Infra':40,'HM':20]]],'Involvement':['multival',['teacher':['A':40,'B':50,'C':10],'parent':['A':20,'B':60,'C':20]]]] `
+`'community':['Teacher Concerns?':['multival',['teacher':['TLM':40,'HM':20]]],
+
+'Parent Concerns?':['multival',['parent':['Infra':40,'HM':20]]],
+
+'Involvement?':['multival',['teacher':['A':40,'B':50,'C':10],'parent':['A':20,'B':60,'C':20]]]] `
 
 `'common':['q1':['boolean',['staff':['yes':44,'no:56]]],'q2':['multival',['staff':['A':34,'B':31,'C':35]]]]}`
 
@@ -95,9 +99,9 @@ Response
    * Aggregated Answers
 
 JSON
-`{'Bangalore South':['total schools','num schools':500,'num stories':400,'call volume':2000,'Top concern':['teacher':'TLM','parent':'Teacher Involment','community':'Lack of Infrastructure'],`
+`{'Bangalore South':['total schools':800,'num schools':500,'num stories':400,'call volume':2000,'Top concern':['teacher':'TLM','parent':'Teacher Involment','community':'Lack of Infrastructure'],`
 
-`'Bangalore Central':['total schools','num schools':500,'num stories':400,'call volume':2000,'Top concern':['teacher':'TLM','parent':'Teacher Involment','community':'Lack of Infrastructure'],`
+`'Bangalore Central':['total schools':800,'num schools':500,'num stories':400,'call volume':2000,'Top concern':['teacher':'TLM','parent':'Teacher Involment','community':'Lack of Infrastructure'],`
 
-`'Bangalore North':['total schools','num schools':500,'num stories':400,'call volume':2000,'Top concern':['teacher':'TLM','parent':'Teacher Involment','community':'Lack of Infrastructure']}`
+`'Bangalore North':['total schools':800,'num schools':500,'num stories':400,'call volume':2000,'Top concern':['teacher':'TLM','parent':'Teacher Involment','community':'Lack of Infrastructure']}`
 
