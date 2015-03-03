@@ -29,6 +29,7 @@ https://github.com/klpdotorg/dubdubdub/wiki/API-Specification#8-get-apivversionb
 Query parameters
    * source. Optional ('all','ivrs','community','website'). Default is 'all'.
    * type. Optional ('schools', 'preschools'). Default is 'schools'.
+   * academic year.
 
 Response 
    * Count of stories per source
@@ -50,7 +51,8 @@ JSON
 Query parameters
    * source. Optional ('all','ivrs','community','website'). Default is 'all'.
    * type. Optional ('schools', 'preschools'). Default is 'schools'.
-   * summary. Optional (true, false). Default is true.
+   * summary.
+   * academic year.
 
 Response 
    * Aggregated answer response
@@ -72,10 +74,27 @@ JSON
 ### 3. GET /api/v:version/stories/boundary/admin1/:id/callvolume the specific boundary (either admin1, 2 or 3, parliament, assembly, ward, pincode).
 Query Parameters
    * academic year
+   * type. Optional ('schools', 'preschools'). Default is 'schools'.
 
 Response 
    * Volume by month
 
 JSON
 `{'volumes':['Jan':200,'Feb:300,'Mar':400...]}`
+
+### 4. GET /api/v:version/stories/boundary/admin1/:id/callvolume the specific boundary (either admin1, 2 or 3, parliament, assembly, ward, pincode).
+Query Parameters
+   * academic year
+   * type. Optional ('schools', 'preschools'). Default is 'schools'.
+
+Response 
+   * Neighbours - Names and ID
+   * Aggregated Answers
+
+JSON
+`{'Bangalore South':['total schools','num schools':500,'num stories':400,'call volume':2000,'Top concern':['teacher':'TLM','parent':'Teacher Involment','community':'Lack of Infrastructure'],`
+
+`'Bangalore Central':['total schools','num schools':500,'num stories':400,'call volume':2000,'Top concern':['teacher':'TLM','parent':'Teacher Involment','community':'Lack of Infrastructure'],`
+
+'Bangalore North':['total schools','num schools':500,'num stories':400,'call volume':2000,'Top concern':['teacher':'TLM','parent':'Teacher Involment','community':'Lack of Infrastructure']}`
 
