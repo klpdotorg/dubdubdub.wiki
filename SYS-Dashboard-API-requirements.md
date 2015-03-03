@@ -25,8 +25,9 @@ Need to think about this a bit (and edit this page) -- maybe we need different e
 
 https://github.com/klpdotorg/dubdubdub/wiki/API-Specification#8-get-apivversionboundaryparliamentid-returns-the-specific-boundary-either-admin1-2-or-3
 
-### 1. GET /api/v:version/stories/boundary/admin1/:id/ the specific boundary (either admin1, 2 or 3, parliament, assembly, ward, pincode).
+### 1. GET /api/v:version/stories/ 
 Query parameters
+   * boundary. 'admin1=id'/'parliament=id'/'pincode=value'/'school=id'
    * source. Optional ('all','ivrs','community','website'). Default is 'all'.
    * type. Optional ('schools', 'preschools'). Default is 'schools'.
    * academic year.
@@ -47,11 +48,11 @@ JSON
 
 `'respondents':['school':['parents':400,'teachers':300,'community':150,'staff':150], 'preschool':['parents':100,'teachers':100,'community':150,'staff':0]]}`
 
-### 2. GET /api/v:version/stories/boundary/admin1/:id/ the specific boundary (either admin1, 2 or 3, parliament, assembly, ward, pincode).
+### 2. GET /api/v:version/stories/summary/
 Query parameters
+   * boundary. 'admin1=id'/'parliament=id'/'pincode=value'/'school=id'
    * source. Optional ('all','ivrs','community','website'). Default is 'all'.
    * type. Optional ('schools', 'preschools'). Default is 'schools'.
-   * summary.
    * academic year.
 
 Response 
@@ -71,8 +72,9 @@ JSON
 `'common':['q1':['boolean',['staff':['yes':44,'no:56]]],'q2':['multival',['staff':['A':34,'B':31,'C':35]]]]}`
 
 
-### 3. GET /api/v:version/stories/boundary/admin1/:id/callvolume the specific boundary (either admin1, 2 or 3, parliament, assembly, ward, pincode).
+### 3. GET /api/v:version/stories/callvolume/
 Query Parameters
+   * boundary. 'admin1=id'/'parliament=id'/'pincode=value'/'school=id'
    * academic year
    * type. Optional ('schools', 'preschools'). Default is 'schools'.
 
@@ -82,8 +84,9 @@ Response
 JSON
 `{'volumes':['Jan':200,'Feb:300,'Mar':400...]}`
 
-### 4. GET /api/v:version/stories/boundary/admin1/:id/callvolume the specific boundary (either admin1, 2 or 3, parliament, assembly, ward, pincode).
+### 4. GET /api/v:version/stories/compare
 Query Parameters
+   * boundary. 'admin1=id'/'parliament=id'/'pincode=value'/'school=id'
    * academic year
    * type. Optional ('schools', 'preschools'). Default is 'schools'.
 
