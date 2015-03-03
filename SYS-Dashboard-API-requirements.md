@@ -96,5 +96,5 @@ JSON
 
 `'Bangalore Central':['total schools','num schools':500,'num stories':400,'call volume':2000,'Top concern':['teacher':'TLM','parent':'Teacher Involment','community':'Lack of Infrastructure'],`
 
-'Bangalore North':['total schools','num schools':500,'num stories':400,'call volume':2000,'Top concern':['teacher':'TLM','parent':'Teacher Involment','community':'Lack of Infrastructure']}`
+`'Bangalore North':['total schools','num schools':500,'num stories':400,'call volume':2000,'Top concern':['teacher':'TLM','parent':'Teacher Involment','community':'Lack of Infrastructure']}`
 
