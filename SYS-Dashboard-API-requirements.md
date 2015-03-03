@@ -68,9 +68,7 @@ JSON
 `'website': ['q1':['boolean',['volunteer':['yes':44,'no:56]]],'q2':['boolean',['volunteer':['yes':54,'no:46]]]],`
 
 `'community':['Teacher Concerns?':['multival',['teacher':['TLM':40,'HM':20]]],
-
 'Parent Concerns?':['multival',['parent':['Infra':40,'HM':20]]],
-
 'Involvement?':['multival',['teacher':['A':40,'B':50,'C':10],'parent':['A':20,'B':60,'C':20]]]] `
 
 `'common':['q1':['boolean',['staff':['yes':44,'no:56]]],'q2':['multival',['staff':['A':34,'B':31,'C':35]]]]}`
