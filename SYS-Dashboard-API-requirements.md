@@ -32,9 +32,9 @@ Query parameters
 
 Pagination - specify page number in the response.
 
-Response - `{
-'count_stories': ['school':['ivrs':500,'community':300,'website':200]],'preschool':['ivrs':200,'community':100,'website':50]], 
-'count_total_schools': ['school':1000,'preschool':500], 
-'count_schools_with_stories': ['school':['ivrs':500,'community':300,'website':200]],'preschool':['ivrs':200,'community':100,'website':50]]
-'respondants':['school':['parents':400,'teachers':300,'community':150,'staff':150], 'preschool':['parents':100,'teachers':100,'community':150,'staff':0]
-}`
+Response - {
+`'count_stories': ['school':['ivrs':500,'community':300,'website':200]],'preschool':['ivrs':200,'community':100,'website':50]],`
+`'count_total_schools': ['school':1000,'preschool':500],`
+`'count_schools_with_stories': ['school':['ivrs':500,'community':300,'website':200]],'preschool':['ivrs':200,'community':100,'website':50]],`
+`'respondants':['school':['parents':400,'teachers':300,'community':150,'staff':150], 'preschool':['parents':100,'teachers':100,'community':150,'staff':0]`
+}
