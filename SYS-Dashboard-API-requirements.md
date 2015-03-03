@@ -48,7 +48,7 @@ JSON
 
 `'respondents':['school':['parents':400,'teachers':300,'community':150,'staff':150], 'preschool':['parents':100,'teachers':100,'community':150,'staff':0]]}`
 
-### 2. GET /api/v:version/stories/summary/
+### 2. GET /api/v:version/stories/details/
 Query parameters
    * boundary. 'admin1=id'/'parliament=id'/'pincode=value'/'school=id'
    * source. Optional ('all','ivrs','community','website'). Default is 'all'.
@@ -84,7 +84,7 @@ Response
 JSON
 `{'volumes':['Jan':200,'Feb:300,'Mar':400...]}`
 
-### 4. GET /api/v:version/stories/compare
+### 4. GET /api/v:version/stories/comparison/
 Query Parameters
    * boundary. 'admin1=id'/'parliament=id'/'pincode=value'/'school=id'
    * academic year
