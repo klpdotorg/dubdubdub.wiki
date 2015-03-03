@@ -22,3 +22,19 @@ To provide a summary per SYS source --
 /api/v1/stories/meta/?source=<source> (not sure this is the best URL / format, just needs to be similar to what we already have here..)
 
 Need to think about this a bit (and edit this page) -- maybe we need different end-points for different sources that return slightly different things.
+
+https://github.com/klpdotorg/dubdubdub/wiki/API-Specification#8-get-apivversionboundaryparliamentid-returns-the-specific-boundary-either-admin1-2-or-3
+
+### 1. GET /api/v:version/stories/boundary/admin1/:id/ the specific boundary (either admin1, 2 or 3, parliament, assembly, ward, pincode).
+Query parameters
+   * source. Optional (ivrs,community,website). Default 'website'
+   * type. Optional. 'all', 'schools', 'preschools'. Default is 'all'.
+
+Pagination - specify page number in the response.
+
+Response - `{
+'count_stories': ['school':['ivrs':500,'community':300,'website':200]],'preschool':['ivrs':200,'community':100,'website':50]], 
+'count_total_schools': ['school':1000,'preschool':500], 
+'count_schools_with_stories': ['school':['ivrs':500,'community':300,'website':200]],'preschool':['ivrs':200,'community':100,'website':50]]
+'respondants':['school':['parents':400,'teachers':300,'community':150,'staff':150], 'preschool':['parents':100,'teachers':100,'community':150,'staff':0]
+}`
