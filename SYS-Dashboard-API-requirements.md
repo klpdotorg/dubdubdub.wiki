@@ -30,7 +30,8 @@ Query parameters
    * boundary. 'admin1=id'/'parliament=id'/'pincode=value'/'school=id'
    * source. Optional ('all','ivrs','community','website'). Default is 'all'.
    * type. Optional ('schools', 'preschools'). Default is 'schools'.
-   * academic year.
+   * start date
+   * end date
 
 Response 
    * Count of stories per source
@@ -53,7 +54,8 @@ Query parameters
    * boundary. 'admin1=id'/'parliament=id'/'pincode=value'/'school=id'
    * source. Optional ('all','ivrs','community','website'). Default is 'all'.
    * type. Optional ('schools', 'preschools'). Default is 'schools'.
-   * academic year.
+   * start date
+   * end date
 
 Response 
    * Aggregated answer response
@@ -71,14 +73,15 @@ JSON
 'Parent Concerns?':['multival',['parent':['Infra':40,'HM':20]]],
 'Involvement?':['multival',['teacher':['A':40,'B':50,'C':10],'parent':['A':20,'B':60,'C':20]]]] `
 
-`'common':['q1':['boolean',['staff':['yes':44,'no:56]]],'q2':['multival',['staff':['A':34,'B':31,'C':35]]]]}`
+`'featured':['q1':['boolean',['staff':['yes':44,'no:56]]],'q2':['multival',['staff':['A':34,'B':31,'C':35]]]]}`
 
 
-### 3. GET /api/v:version/stories/callvolume/
+### 3. GET /api/v:version/stories/volume/
 Query Parameters
    * boundary. 'admin1=id'/'parliament=id'/'pincode=value'/'school=id'
-   * academic year
    * type. Optional ('schools', 'preschools'). Default is 'schools'.
+   * start date
+   * end date
 
 Response 
    * Volume by month
@@ -87,10 +90,14 @@ JSON
 `{'volumes':['Jan':200,'Feb:300,'Mar':400...]}`
 
 ### 4. GET /api/v:version/stories/comparison/
+Depends on ###  GET /api/v:version/boundary/neighbours
+
+--- On hold
 Query Parameters
    * boundary. 'admin1=id'/'parliament=id'/'pincode=value'/'school=id'
-   * academic year
    * type. Optional ('schools', 'preschools'). Default is 'schools'.
+   * start date
+   * end date
 
 Response 
    * Neighbours - Names and ID
