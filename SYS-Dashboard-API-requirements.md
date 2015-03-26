@@ -90,9 +90,10 @@ JSON
 `{'volumes':['Jan':200,'Feb:300,'Mar':400...]}`
 
 ### 4. GET /api/v:version/stories/comparison/
-Depends on ###  GET /api/v:version/boundary/neighbours
+Depends on GET /api/v:version/boundary/neighbours
 
 --- On hold
+
 Query Parameters
    * boundary. 'admin1=id'/'parliament=id'/'pincode=value'/'school=id'
    * type. Optional ('schools', 'preschools'). Default is 'schools'.
