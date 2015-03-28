@@ -14,7 +14,7 @@ If dates not mentioned, tries to fetch the IVRS data for 'today'. Otherwise fetc
 
 Populates the db with questions for community feedback V1.
 
-- `./manage.py fetchcommunitydatav1`
+- `./manage.py fetchcommunityv1`
 
 This command needs to have the version 1 community feedback sheet named `communityv1.csv` in the same folder as `manage.py`. Fetches the community feedback data for version 1 and creates the corresponding Answers & Stories in the db.
 
@@ -23,7 +23,7 @@ This command needs to have the version 1 community feedback sheet named `communi
 
 Populates the db with questions for community feedback V2.
 
-- `./manage.py fetchcommunitydatav2`
+- `./manage.py fetchcommunityv2`
 
 This command needs to have the version 2 community feedback sheet named `communityv2.csv` in the same folder as `manage.py`. Fetches the community feedback data for version 2 and creates the corresponding Answers & Stories in the db.
 
