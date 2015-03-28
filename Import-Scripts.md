@@ -1,0 +1,33 @@
+This Wiki refers to https://github.com/klpdotorg/dubdubdub/issues/465. It lists out the management commands that needs to be run in order to import data from IVRS and Community sheets.
+
+### IVRS
+- `./manage.py populateivrsdata`
+
+Populates the db with questions for IVRS.
+
+- `./manage.py fetchivrs [--from=20/12/2014 --to=21/12/2014]`
+
+If dates not mentioned, tries to fetch the IVRS data for 'today'. Otherwise fetches the IVRS data from the the API for the given dates, and creates the corresponding Answers & Stories in the db.
+
+### Community Feedback (version 1)
+- `./manage.py populatecommunitydatav1`
+
+Populates the db with questions for community feedback V1.
+
+- `./manage.py fetchcommunitydatav1`
+
+This command needs to have the version 1 community feedback sheet named `communityv1.csv` in the same folder as `manage.py`. Fetches the community feedback data for version 1 and creates the corresponding Answers & Stories in the db.
+
+### Community Feedback (version 2)
+- `./manage.py populatecommunitydatav2`
+
+Populates the db with questions for community feedback V2.
+
+- `./manage.py fetchcommunitydatav2`
+
+This command needs to have the version 2 community feedback sheet named `communityv2.csv` in the same folder as `manage.py`. Fetches the community feedback data for version 2 and creates the corresponding Answers & Stories in the db.
+
+### Answer Merge
+- `./manage.py answermerge`
+
+Merges identical answers in the db. Refer to https://github.com/klpdotorg/dubdubdub/issues/450
