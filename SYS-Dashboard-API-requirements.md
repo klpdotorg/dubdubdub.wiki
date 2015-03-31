@@ -41,13 +41,58 @@ Response
 
 JSON
 
-`{'count_stories': ['school':['ivrs':500,'community':300,'website':200]],'preschool':['ivrs':200,'community':100,'website':50]],`
+`{   'total':[{
+        'label': 'Schools',
+        'count': 1000 
+      },{
+        'label': 'Schools with Stories',
+        'count': 800
+      },{
+        'label': 'Stories',
+        'count': 3000
+      }],
+     'ivrs':[{
+        'label': 'Schools',
+        'count': 1000
+      },{
+        'label': 'Schools with Stories',
+        'count': 800
+      },{
+        'label': 'Calls received',
+        'count': 3000
+      },{
+        'label': 'Academic Year',
+        'count': '2015-2016'
+      }],
+      'survey':[{
+        'label': 'Schools',
+        'count': 1000
+      },{
+        'label': 'Schools with Stories',
+        'count': 800
+      },{
+        'label': 'Stories',
+        'count': 3000
+      },{
+        'label': 'Academic Year',
+        'count': '2015-2016'
+      }],
+      'web':[{
+        'label': 'Schools',
+        'count': 1000
+      },{
+        'label': 'Schools with Stories',
+        'count': 800
+      },{
+        'label': 'Verified Stories',
+        'count': 3000
+      },{
+        'label': 'Academic Year',
+        'count': '2015-2016'
+      }] };`
 
-`'count_total_schools': ['school':1000,'preschool':500],`
-
-`'count_schools_with_stories': ['school':['ivrs':500,'community':300,'website':200]],'preschool':['ivrs':200,'community':100,'website':50]],`
-
-`'respondents':['school':['parents':400,'teachers':300,'community':150,'staff':150], 'preschool':['parents':100,'teachers':100,'community':150,'staff':0]]}`
+`'respondents':{'school':{'parents':400,'teachers':300,'community':150,'staff':150}, 
+                'preschool':{'parents':100,'teachers':100,'community':150,'staff':0}}`
 
 ### 2. GET /api/v:version/stories/details/
 Query parameters
@@ -65,9 +110,62 @@ Response
 
 JSON
 
-`{'answers'['ivrs':['q1':['boolean',['staff':['yes':44,'no:56]]],'q2':['multival',['staff':['A':34,'B':31,'C':35]]]],`
+`{'featured':[{
+        'question': 'IVRS: How many schools had all teachers present on the Day of Visit?',
+        'score': 440,
+        'total': 1000,
+        'percent': 44
+      },{
+        'question': 'IVRS: How many schools had classes being conducted?',
+        'score': 260,
+        'total': 1000,
+        'percent': 26
+      },{
+        'question': 'Surveys: How many schools had functional toilets?',
+        'score': 300,
+        'total': 1000,
+        'percent': 30
+      },{
+        'question': 'Surveys: How many schools had drinking water?',
+        'score': 440,
+        'total': 1000,
+        'percent': 44
+      }],`
 
-`'website': ['q1':['boolean',['volunteer':['yes':44,'no:56]]],'q2':['boolean',['volunteer':['yes':54,'no:46]]]],`
+`'ivrs': {'questions':{
+        'question': 'How many schools were open on the day of visit?',
+        'score': 440,
+        'total': 1000,
+        'percent': 44
+      },{
+        'question': 'In how many schools was the Headmaster present?',
+        'score': 260,
+        'total': 1000,
+        'percent': 26
+      },{
+        'question': 'In how many schools were the toilets in good condition?',
+        'score': 300,
+        'total': 1000,
+        'percent': 30
+    },'grades':[{
+        'value': 'A',
+        'score': 440,
+        'total': 1000,
+        'percent': 44,
+        'color':'green-leaf'
+      },{
+        'value': 'B',
+        'score': 260,
+        'total': 1000,
+        'percent': 26,
+        'color':'orange-mild'
+      },{
+        'value': 'C',
+        'score': 300,
+        'total': 1000,
+        'percent': 30,
+        'color':'pink-salmon'
+    },`
 
 `'community':['Teacher Concerns?':['multival',['teacher':['TLM':40,'HM':20]]],
 'Parent Concerns?':['multival',['parent':['Infra':40,'HM':20]]],
