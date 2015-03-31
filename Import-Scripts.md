@@ -9,23 +9,29 @@ Populates the db with questions for IVRS.
 
 If dates not mentioned, tries to fetch the IVRS data for 'today'. Otherwise fetches the IVRS data from the the API for the given dates, and creates the corresponding Answers & Stories in the db.
 
+Unmatched school IDs will be available in the ivrs_errors.log file within the project root.
+
 ### Community Feedback (version 1)
 - `./manage.py populatecommunitydatav1`
 
 Populates the db with questions for community feedback V1.
 
-- `./manage.py fetchcommunityv1`
+- `./manage.py fetchcommunityv1`--file=path_to_file
 
-This command needs to have the version 1 community feedback sheet named `communityv1.csv` in the same folder as `manage.py`. Fetches the community feedback data for version 1 and creates the corresponding Answers & Stories in the db.
+Pass in the file path as an argument. Fetches the community feedback data for version 1 and creates the corresponding Answers & Stories in the db.
+
+Unmatched school IDs will be available in the school_errors.log file within the project root.
 
 ### Community Feedback (version 2)
 - `./manage.py populatecommunitydatav2`
 
 Populates the db with questions for community feedback V2.
 
-- `./manage.py fetchcommunityv2`
+- `./manage.py fetchcommunityv2`--file=path_to_file
 
-This command needs to have the version 2 community feedback sheet named `communityv2.csv` in the same folder as `manage.py`. Fetches the community feedback data for version 2 and creates the corresponding Answers & Stories in the db.
+Pass in the file path as an argument. Fetches the community feedback data for version 2 and creates the corresponding Answers & Stories in the db.
+
+Unmatched DISE codes and unmatched dise-school codes will be available in dise_errors.log file.
 
 ### Answer Merge
 - `./manage.py answermerge`
