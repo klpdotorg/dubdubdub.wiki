@@ -16,7 +16,7 @@ Unmatched school IDs will be available in the ivrs_errors.log file within the pr
 
 Populates the db with questions for community feedback V1.
 
-- `./manage.py fetchcommunityv1`--file=path_to_file
+- `./manage.py fetchcommunityv1 --file=path_to_file`
 
 Pass in the file path as an argument. Fetches the community feedback data for version 1 and creates the corresponding Answers & Stories in the db.
 
@@ -27,7 +27,7 @@ Unmatched school IDs will be available in the school_errors.log file within the 
 
 Populates the db with questions for community feedback V2.
 
-- `./manage.py fetchcommunityv2`--file=path_to_file
+- `./manage.py fetchcommunityv2 --file=path_to_file`
 
 Pass in the file path as an argument. Fetches the community feedback data for version 2 and creates the corresponding Answers & Stories in the db.
 
