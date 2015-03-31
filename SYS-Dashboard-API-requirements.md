@@ -167,11 +167,79 @@ JSON
         'color':'pink-salmon'
     },`
 
-`'community':['Teacher Concerns?':['multival',['teacher':['TLM':40,'HM':20]]],
-'Parent Concerns?':['multival',['parent':['Infra':40,'HM':20]]],
-'Involvement?':['multival',['teacher':['A':40,'B':50,'C':10],'parent':['A':20,'B':60,'C':20]]]] `
+`'community': [{
+        'question': 'How many schools are the teachers regular?',
+        'score': 440,
+        'total': 1000,
+        'percent': 44
+      },{
+        'question': 'How many schools have sufficient teachers?',
+        'score': 260,
+        'total': 1000,
+        'percent': 26
+      },{
+        'question': 'In how many schools are teachers taking classes regularly?',
+        'score': 300,
+        'total': 1000,
+        'percent': 30
+      },{
+        'question': 'How many schools have children getting academic attenction?',
+        'score': 440,
+        'total': 1000,
+        'percent': 44
+      },{
+        'question': 'In how many schools are SDMC members involved?',
+        'score': 260,
+        'total': 1000,
+        'percent': 26
+      },{
+        'question': 'In how many schools are there no concerns about Mid-day Meals?',
+        'score': 300,
+        'total': 1000,
+        'percent': 30
+    }] `
 
-`'featured':['q1':['boolean',['staff':['yes':44,'no:56]]],'q2':['multival',['staff':['A':34,'B':31,'C':35]]]]}`
+`'web':{'questions':[{
+        'question': 'Where there was evidence of a Mid-day meal served:',
+        'score': 440,
+        'total': 1000,
+        'percent': 44
+      },{
+        'question': 'Where 50% of children enrolled in the school were present:',
+        'score': 260,
+        'total': 1000,
+        'percent': 26
+      },{
+        'question': 'Where all the teachers for all classes were present:',
+        'score': 300,
+        'total': 1000,
+        'percent': 30
+      }],
+      'facilities':[{
+        'facility': 'All weather pucca building',
+        'icon': ['fa fa-university'],
+        'percent': 44
+      },{
+        'facility': 'Playground',
+        'icon': ['fa fa-futbol-o'],
+        'percent': 45
+      },{
+        'facility': 'Drinking Water',
+        'icon': ['fa  fa-tint'],
+        'percent': 54
+       },{
+        'facility': 'Library',
+        'icon': ['fa fa-book'],
+        'percent': 64
+      },{
+        'facility': 'Toilets',
+        'icon': ['fa fa-male','fa fa-female'],
+        'percent': 74
+      },{
+        'facility': 'Secure Boundary Wall',
+        'icon': ['fa fa-circle-o-notch'],
+        'percent': 34
+      }]`
 
 
 ### 3. GET /api/v:version/stories/volume/
@@ -203,9 +271,33 @@ Response
    * Aggregated Answers
 
 JSON
-`{'Bangalore South':['total schools':800,'num schools':500,'num stories':400,'call volume':2000,'Top concern':['teacher':'TLM','parent':'Teacher Involment','community':'Lack of Infrastructure'],`
-
-`'Bangalore Central':['total schools':800,'num schools':500,'num stories':400,'call volume':2000,'Top concern':['teacher':'TLM','parent':'Teacher Involment','community':'Lack of Infrastructure'],`
-
-`'Bangalore North':['total schools':800,'num schools':500,'num stories':400,'call volume':2000,'Top concern':['teacher':'TLM','parent':'Teacher Involment','community':'Lack of Infrastructure']}`
+ `neighbours = [{
+        'name': 'Bangalore North',
+        'schools': 1000,
+        'stories': 440,
+        'needs_volunteer': 'Playground',
+        'needs_community': 'Playground',
+        'ivrs': 500
+      },{
+        'name': 'Bangalore South',
+        'schools': 1000,
+        'stories': 540,
+        'needs_volunteer': 'Drinking Water',
+        'needs_community': 'Mid-day Meals',
+        'ivrs': 600
+      },{
+        'name': 'Bangalore Central',
+        'schools': 1000,
+        'stories': 640,
+        'needs_volunteer': 'Drinking Water',
+        'needs_community': 'Playground',
+        'ivrs': 600
+      },{
+        'name': 'Bangalore Rural',
+        'schools': 1000,
+        'stories': 740,
+        'needs_volunteer': 'Playground',
+        'needs_community': 'Mid-day Meals',
+        'ivrs': 600
+      }];`
 
