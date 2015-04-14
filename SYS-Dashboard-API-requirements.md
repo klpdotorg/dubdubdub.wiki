@@ -41,7 +41,7 @@ Response
 
 JSON
 
-`{   'total':[{
+`{'school':{   'total':[{
         'label': 'Schools',
         'count': 1000 
       },{
@@ -89,7 +89,56 @@ JSON
       },{
         'label': 'Academic Year',
         'count': '2015-2016'
-      }] };`
+      }] },
+preschool':{   'total':[{
+        'label': 'Preschools',
+        'count': 1000 
+      },{
+        'label': 'Preschools with Stories',
+        'count': 800
+      },{
+        'label': 'Stories',
+        'count': 3000
+      }],
+     'ivrs':[{
+        'label': 'Preschools',
+        'count': 1000
+      },{
+        'label': 'Preschools with Stories',
+        'count': 800
+      },{
+        'label': 'Calls received',
+        'count': 3000
+      },{
+        'label': 'Academic Year',
+        'count': '2015-2016'
+      }],
+      'survey':[{
+        'label': 'Preschools',
+        'count': 1000
+      },{
+        'label': 'Preschools with Stories',
+        'count': 800
+      },{
+        'label': 'Stories',
+        'count': 3000
+      },{
+        'label': 'Academic Year',
+        'count': '2015-2016'
+      }],
+      'web':[{
+        'label': 'Preschools',
+        'count': 1000
+      },{
+        'label': 'Preschools with Stories',
+        'count': 800
+      },{
+        'label': 'Verified Stories',
+        'count': 3000
+      },{
+        'label': 'Academic Year',
+        'count': '2015-2016'
+      }] }};`
 
 `'respondents':{'school':{'parents':400,'teachers':300,'community':150,'staff':150}, 
                 'preschool':{'parents':100,'teachers':100,'community':150,'staff':0}}`
