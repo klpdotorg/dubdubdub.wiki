@@ -143,6 +143,10 @@ preschool':{   'total':[{
 `'respondents':{'school':{'parents':400,'teachers':300,'community':150,'staff':150}, 
                 'preschool':{'parents':100,'teachers':100,'community':150,'staff':0}}`
 
+IMPLEMENTED JSON
+
+`{"ivrs": {"schools": 423, "stories": 1140}, "web": {"schools": 1775, "verified_stories": 2001, "stories": 2008}, "respondents": {"SDMC_MEMBER": 584, "CBO_MEMBER": 539, "PARENTS": 777, "TEACHERS": 94, "VOLUNTEER": 667, "EDUCATED_YOUTH": 666}, "total": {"schools": 20649, "stories": 6478, "schools_with_stories": 2482}, "community": {"schools": 741, "stories": 3330}}`
+
 ### 2. GET /api/v:version/stories/details/
 Query parameters
    * boundary. 'admin1=id'/'parliament=id'/'pincode=value'/'school=id'
@@ -290,6 +294,15 @@ JSON
         'percent': 34
       }]`
 
+IMPLEMENTED_JSON
+
+`{"ivrs": [{"question": {"display_text": null, "text": "Was the school open?", "key": null}, "answers": {"options": {"1": 1138, "0": 2}, "question_type": "checkbox"}}, {"question": {"display_text": null, "text": "Was the headmaster present?", "key": null}, "answers": {"options": {"1": 999, "0": 141}, "question_type": "checkbox"}}, {"question": {"display_text": null, "text": "Were all the teachers present?", "key": null}, "answers": {"options": {"1": 928, "0": 212}, "question_type": "checkbox"}}, {"question": {"display_text": null, "text": "Were the toilets for children in good condition?", "key": null}, "answers": {"options": {"1": 978, "0": 162}, "question_type": "checkbox"}}, {"question": {"display_text": null, "text": "Were classes being conducted properly?", "key": null}, "answers": {"options": {"1": 993, "0": 147}, "question_type": "checkbox"}}, {"question": {"display_text": null, "text": "Is this a A, B or C grade school based on your observations?", "key": null}, "answers": {"options": {"1": 507, "3": 137, "2": 496}, "question_type": "numeric"}}],`
+
+`"web": [{"question": {"display_text": null, "text": "An All weather (pucca) building", "key": null}, "answers": {"options": {"No": 1, "yes": 41, "Yes": 7, "24": 1, "10": 5, "13": 1, "12": 3, "15": 2, "14": 1, "16": 1, "NO": 26, "40": 1, "1": 3, "3": 6, "2": 7, "5": 3, "4": 7, "6": 3, "YES": 440}, "question_type": "checkbox"}}, {"question": {"display_text": null, "text": "Separate office for Headmaster", "key": null}, "answers": {"options": {"YES": 141, "NO": 325, "Yes": 27, "yes": 39, "No": 17, "Available and functional": 7}, "question_type": "checkbox"}}, {"question": {"display_text": null, "text": "Teaching and Learning material", "key": null}, "answers": {"options": {"on": 1, "yes": 42, "YES": 451, "NO": 15}, "question_type": "checkbox"}}, {"question": {"display_text": null, "text": "Sufficient number of class rooms", "key": null}, "answers": {"options": {"yes": 43, "YES": 229, "NO": 237}, "question_type": "checkbox"}}, {"question": {"display_text": null, "text": "Were at least 50% of the children enrolled present on the day you visited the school?", "key": null}, "answers": {"options": {"yes": 56, "YES": 335, "NO": 131}, "question_type": "radio"}}, {"question": {"display_text": null, "text": "Were all teachers present on the day you visited the school?", "key": null}, "answers": {"options": {"yes": 50, "NO": 248, "YES": 218, "No": 1}, "question_type": "radio"}}],`
+
+`"featured": [], `
+
+`"community": [{"question": {"display_text": null, "text": "Are the teachers regular?", "key": null}, "answers": {"options": {"1": 2774, "0": 344, "Yes": 158, "No": 9}, "question_type": "checkbox"}}, {"question": {"display_text": null, "text": "Do teacher take classes regularly?", "key": null}, "answers": {"options": {"1": 2641, "0": 555, "Yes": 149, "No": 20}, "question_type": "checkbox"}}, {"question": {"display_text": null, "text": "Are the children getting the required academic attenction from the teachers?", "key": null}, "answers": {"options": {"1": 2501, "0": 699, "Yes": 136, "No": 42}, "question_type": "checkbox"}}, {"question": {"display_text": null, "text": "Is there any concern pertaining to the mid day meal?", "key": null}, "answers": {"options": {"1": 2394, "0": 850, "Yes": 151, "No": 25}, "question_type": "checkbox"}}, {"question": {"display_text": null, "text": "Are the SDMC members involved in the progress of the school?", "key": null}, "answers": {"options": {"1": 2322, "0": 829, "Yes": 142, "No": 23}, "question_type": "checkbox"}}, {"question": {"display_text": null, "text": "Does the school have safe drinking water?", "key": null}, "answers": {"options": {"1": 2440, "0": 883, "Yes": 140, "No": 33}, "question_type": "checkbox"}}, {"question": {"display_text": null, "text": "Does school has functioning toiltes for children?", "key": null}, "answers": {"options": {"1": 2231, "0": 972, "Yes": 146, "No": 28}, "question_type": "checkbox"}}, {"question": {"display_text": null, "text": "Does the school has sufficient teacher?", "key": null}, "answers": {"options": {"1": 2240, "0": 851, "Yes": 147, "No": 14}, "question_type": "checkbox"}}]}`
 
 ### 3. GET /api/v:version/stories/volume/
 Query Parameters
@@ -303,6 +316,10 @@ Response
 
 JSON
 `{'volumes':['Jan':200,'Feb:300,'Mar':400...]}`
+
+IMPLEMENTED_JSON
+
+`{"volumes": {"February": 615, "October": 612, "March": 193, "August": 1224, "September": 2056, "January": 347, "June": 160, "April": 466, "December": 211, "November": 119, "July": 475}}`
 
 ### 4. GET /api/v:version/stories/comparison/
 Depends on GET /api/v:version/boundary/neighbours
