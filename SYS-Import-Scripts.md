@@ -37,3 +37,9 @@ Unmatched DISE codes and unmatched dise-school codes will be available in dise_e
 - `./manage.py answermerge`
 
 Merges identical answers in the db. Refer to https://github.com/klpdotorg/dubdubdub/issues/450
+
+### Import Question Metadata (keys and display text)
+
+    ./manage.py import_question_metadata --file=/path/to/file
+
+This imports the keys and display texts specified in the CSV file (downloaded as CSV from https://docs.google.com/spreadsheets/d/1F5ECy2_Vq23lDJCVQTyZ9K29CIlb_lsmdaLc6PNtVkQ/ )
