@@ -1,45 +1,45 @@
 This Wiki refers to https://github.com/klpdotorg/dubdubdub/issues/465. It lists out the management commands that needs to be run in order to import data from IVRS and Community sheets.
 
 ### IVRS
-- `./manage.py populateivrsdata`
+- `python manage.py populateivrsdata`
 
 Populates the db with questions for IVRS.
 
-- `./manage.py fetchivrs [--from=20/12/2014 --to=21/12/2014]`
+- `python manage.py fetchivrs [--from=20/12/2014 --to=21/12/2014]`
 
 If dates not mentioned, tries to fetch the IVRS data for 'today'. Otherwise fetches the IVRS data from the the API for the given dates, and creates the corresponding Answers & Stories in the db.
 
 Unmatched school IDs will be available in the ivrs_errors.log file within the project root.
 
 ### Community Feedback (version 1)
-- `./manage.py populatecommunitydatav1`
+- `python manage.py populatecommunitydatav1`
 
 Populates the db with questions for community feedback V1.
 
-- `./manage.py fetchcommunityv1 --file=path_to_file`
+- `python manage.py fetchcommunityv1 --file=path_to_file`
 
 Pass in the file path as an argument. Fetches the community feedback data for version 1 and creates the corresponding Answers & Stories in the db.
 
 Unmatched school IDs will be available in the school_errors.log file within the project root.
 
 ### Community Feedback (version 2)
-- `./manage.py populatecommunitydatav2`
+- `python manage.py populatecommunitydatav2`
 
 Populates the db with questions for community feedback V2.
 
-- `./manage.py fetchcommunityv2 --file=path_to_file`
+- `python manage.py fetchcommunityv2 --file=path_to_file`
 
 Pass in the file path as an argument. Fetches the community feedback data for version 2 and creates the corresponding Answers & Stories in the db.
 
 Unmatched DISE codes and unmatched dise-school codes will be available in dise_errors.log file.
 
 ### Answer Merge
-- `./manage.py answermerge`
+- `python manage.py answermerge`
 
 Merges identical answers in the db. Refer to https://github.com/klpdotorg/dubdubdub/issues/450
 
 ### Import Question Metadata (keys and display text)
 
-    ./manage.py import_question_metadata --file=/path/to/file
+    python manage.py import_question_metadata --file=/path/to/file
 
 This imports the keys and display texts specified in the CSV file (downloaded as CSV from https://docs.google.com/spreadsheets/d/1F5ECy2_Vq23lDJCVQTyZ9K29CIlb_lsmdaLc6PNtVkQ/ )
