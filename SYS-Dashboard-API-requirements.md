@@ -143,6 +143,9 @@ preschool':{   'total':[{
 `'respondents':{'school':{'parents':400,'teachers':300,'community':150,'staff':150}, 
                 'preschool':{'parents':100,'teachers':100,'community':150,'staff':0}}`
 
+`'boundary' : {'name': XXXX, 'parent':{'district':XXX,'block':XXXX,'cluster':XXXX}}
+Parent hashmap may not return for constituencies and case of "All". Also, when it's a preschool the names inside the parent boundary should be Project->Circle`
+
 IMPLEMENTED JSON
 
 `{"ivrs": {"schools": 423, "stories": 1140}, "web": {"schools": 1775, "verified_stories": 2001, "stories": 2008}, "respondents": {"SDMC_MEMBER": 584, "CBO_MEMBER": 539, "PARENTS": 777, "TEACHERS": 94, "VOLUNTEER": 667, "EDUCATED_YOUTH": 666}, "total": {"schools": 20649, "stories": 6478, "schools_with_stories": 2482}, "community": {"schools": 741, "stories": 3330}}`
