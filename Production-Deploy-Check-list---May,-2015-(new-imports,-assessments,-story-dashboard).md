@@ -1,7 +1,7 @@
 ### New Imports
 
  - Run migrations
- - Run import scripts (Bibhas, please fill details)
+ - Run import scripts - see: https://github.com/klpdotorg/dubdubdub/wiki/Import-Scripts
 
 
 ### Assessment Aggregations
