@@ -8,3 +8,9 @@
 - put cloned db name in `local_settings.py`
 - `manage.py migrate`
 - run `/sql/create_sequence.sql`
+- run `./imports/importdatafromdb.sh -d dubdubdub_import`
+- `drop materialized view mvw_dise_info_olap;`
+- if your local instance's `klpdise_olap` db is not updated, download `dise_1314.pgsql` from `/home/bibhas` of production server, and then run it on `klpdise_olap`.
+- `/sql/materialized_views.sql`
+- `/sql/refresh_materialized_views.sql`
+- 
