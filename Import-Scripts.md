@@ -13,4 +13,3 @@
 - if your local instance's `klpdise_olap` db is not updated, download `dise_1314.pgsql` from `/home/bibhas` of production server, and then run it on `klpdise_olap`.
 - `/sql/materialized_views.sql`
 - `/sql/refresh_materialized_views.sql`
-- 
