@@ -27,11 +27,16 @@ Unmatched school IDs will be available in the school_errors.log file within the 
 
 Populates the db with questions for community feedback V2.
 
-- `python manage.py fetchcommunityv2 --file=path_to_file`
+- `python manage.py fetchcommunityv2 --file=path_to_file --format=Hosakote1/Hosakote2/v2/GKA1/GKA2`
 
-Pass in the file path as an argument. Fetches the community feedback data for version 2 and creates the corresponding Answers & Stories in the db.
+Pass in the file path as an argument. Pass in the format for the respective sheet that you are importing.
+- Hosakote 2015 is 'Hosakote1'. Other Hosakotes are 'Hosakote2'.
+- GKA 2015 is 'GKA1'. The other is 'GKA2'.
+- Kustagi, Mundaragi and the first v2 sheet are all 'v2'.
 
-Unmatched DISE codes and unmatched dise-school codes will be available in dise_errors.log file.
+Fetches the community feedback data for version 2 and creates the corresponding Answers & Stories in the db.
+
+Unmatched DISE codes and unmatched dise-school/school codes will be available in error_<format>.log file.
 
 ### Answer Merge
 - `python manage.py answermerge`
