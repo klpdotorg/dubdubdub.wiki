@@ -46,7 +46,7 @@ Merges identical answers in the db. Refer to https://github.com/klpdotorg/dubdub
 ### Auto update Questiongroup date ranges
 - `python manage.py updatequestiongroup`
 
-Finds the earliest and latest stories for each Questiongroup and assigns them to that Questiongroup's start_date and end_date respectively.
+Finds the earliest and latest stories for each Questiongroup and assigns them to that Questiongroup's start_date and end_date respectively. Refer to https://github.com/klpdotorg/dubdubdub/issues/550
 
 ### Import Question Metadata (keys and display text)
 
