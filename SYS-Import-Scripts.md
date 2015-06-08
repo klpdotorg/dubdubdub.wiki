@@ -38,6 +38,23 @@ Fetches the community feedback data for version 2 and creates the corresponding 
 
 Unmatched DISE codes and unmatched dise-school/school codes will be available in error_<format>.log file.
 
+### Anganwadi Infrastructure data
+
+Refer to https://github.com/klpdotorg/dubdubdub/issues/507
+
+- `python manage.py populateanganwadiv1`
+- `python manage.py populateanganwadimallur`
+- `python manage.py populateanganwadibangalore`
+
+The above 3 populates the db with questions for all the anganwadi infrastructure surveys.
+
+- `python manage.py fetchanganwadi --file=path_to_file --format=v1/mallur/bangalore`
+
+Pass in the file path as an argument. Pass in the format for the respective sheet that you are importing.
+- 2012 - 2013 is 'v1'.
+- 2013 - 2014 Mallur is 'mallur'.
+- 2013 - 2014 Bangalore is 'bangalore'.
+
 ### Answer Merge
 - `python manage.py answermerge`
 
