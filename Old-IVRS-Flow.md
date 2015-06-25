@@ -36,5 +36,7 @@ There are two types of Schools. One is Pre-School (Anganwadi) and the other is P
 1. In the following question, press 1 for A, 2 for B, 3 for C
    * How would you rank the pre-school you visited - A, B or C?
 
+### Final Common Flow
 
-
+1. Save all the answers
+1. Thank the user for their time.
