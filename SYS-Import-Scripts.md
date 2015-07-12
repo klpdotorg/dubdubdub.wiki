@@ -1,6 +1,6 @@
 This Wiki refers to https://github.com/klpdotorg/dubdubdub/issues/465. It lists out the management commands that needs to be run in order to import data from IVRS and Community sheets.
 
-### IVRS
+### IVRS (version 1)
 - `python manage.py populateivrsdata`
 
 Populates the db with questions for IVRS.
@@ -10,6 +10,15 @@ Populates the db with questions for IVRS.
 If dates not mentioned, tries to fetch the IVRS data for 'today'. Otherwise fetches the IVRS data from the the API for the given dates, and creates the corresponding Answers & Stories in the db.
 
 Unmatched school IDs will be available in the ivrs_errors.log file within the project root.
+
+### IVRS (version 2)
+- `python manage.py populategkaivrsdata`
+
+Populates the db with questions for IVRS.
+
+- `python manage.py fetchgkaivrs
+
+Supposed to run as a cronjob. Checks the currently present `State` instances present in the ivrs app and determines the ones that need to be saved as Stories. Deletes the expired `State`s.
 
 ### Community Feedback (version 1)
 - `python manage.py populatecommunitydatav1`
