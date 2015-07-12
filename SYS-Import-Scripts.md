@@ -16,7 +16,7 @@ Unmatched school IDs will be available in the ivrs_errors.log file within the pr
 
 Populates the db with questions for IVRS.
 
-- `python manage.py fetchgkaivrs
+- `python manage.py fetchgkaivrs`
 
 Supposed to run as a cronjob. Checks the currently present `State` instances present in the ivrs app and determines the ones that need to be saved as Stories. Deletes the expired `State`s.
 
