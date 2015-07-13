@@ -7,6 +7,7 @@ For each Boundary, we need:
   - No of preschools
   - No of schools by SEX_CHOICES (Boy, Girl, Co-ed)
   - No of schools by Type (Lower Primary, Higher Primary, Model School)
+  - No of students by Type
   - Total Boys
   - Total Girls
   - Total Boys DISE (?)
