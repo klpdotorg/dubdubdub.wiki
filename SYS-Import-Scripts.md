@@ -20,6 +20,11 @@ Populates the db with questions for IVRS.
 
 Supposed to run as a cronjob. Checks the currently present `State` instances present in the ivrs app and determines the ones that need to be saved as Stories. Deletes the expired `State`s.
 
+### IVRS (version 3)
+- `python manage.py populatenewivrsdata`
+
+Populates the db with questions for IVRS. Year 2015 - 2016.
+
 ### Community Feedback (version 1)
 - `python manage.py populatecommunitydatav1`
 
