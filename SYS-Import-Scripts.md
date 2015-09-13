@@ -36,9 +36,10 @@ Unmatched school IDs will be available in the school_errors.log file within the 
 
 Populates the db with questions for community feedback V2.
 
-- `python manage.py fetchcommunityv2 --file=path_to_file --format=Hosakote1/Hosakote2/v2/GKA1/GKA2`
+- `python manage.py fetchcommunityv2 --file=path_to_file --format=Hosakote1/Hosakote1-dates/Hosakote2/v2/GKA1/GKA2`
 
 Pass in the file path as an argument. Pass in the format for the respective sheet that you are importing.
+- Hosakote 2015 for the months April, May and June is 'Hosakote1-dates'.
 - Hosakote 2015 is 'Hosakote1'. Other Hosakotes are 'Hosakote2'.
 - GKA 2015 is 'GKA1'. The other is 'GKA2'.
 - Kustagi, Mundaragi and the first v2 sheet are all 'v2'.
@@ -46,6 +47,16 @@ Pass in the file path as an argument. Pass in the format for the respective shee
 Fetches the community feedback data for version 2 and creates the corresponding Answers & Stories in the db.
 
 Unmatched DISE codes and unmatched dise-school/school codes will be available in error_<format>.log file.
+
+### Community Feedback (version 4. Before you ask, version 3 is considered to be the Anganwadi one below)
+
+- `python manage.py populatecommunitydatav4`
+
+Populates the db with questions for community feedback V4.
+
+- `python manage.py fetchcommunityv4 --file=path_to_file
+
+Pass in the file path as an argument.
 
 ### Anganwadi Infrastructure data
 
