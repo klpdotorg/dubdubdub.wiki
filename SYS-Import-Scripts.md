@@ -54,7 +54,7 @@ Unmatched DISE codes and unmatched dise-school/school codes will be available in
 
 Populates the db with questions for community feedback V4.
 
-- `python manage.py fetchcommunityv4 --file=path_to_file
+- `python manage.py fetchcommunityv4 --file=path_to_file`
 
 Pass in the file path as an argument.
 
