@@ -1,4 +1,4 @@
-Process:
+### Process
 
 * A question has a set of answers
 * A question belongs to one or more questiongroups (QG) via a M2M relation through QuestionGroupQuestion (QGQ).
@@ -10,8 +10,8 @@ Process:
 
 
 ```
-1.  q1 = <Question: Was the school open? - radio> #To be deleted.
-2.  q2 = <Question: Was the school open? - checkbox>
+1.  q1 = <Question: Was the school open? - radio> # To be deleted. This is the duplicate.
+2.  q2 = <Question: Was the school open? - checkbox> # This is the original.
 3.  qgq = q1.questiongroupquestions_set.get()
 4.  qgq.question = q2
 5.  qgq.save()
@@ -19,11 +19,43 @@ Process:
 7.  for i in a:
         i.question = q2
         i.save()
+```
 
-1. "Was the school open?"
+### Current state of affairs
+
+Question: "Was the school open?"
 
 Dev:
 
 Belonged to:-
+QG: <Questiongroup: web v2>
 Type: <Question: Was the school open? - radio>
-QG: <Questiongroup: web v1>
+id: 141 (Not deleted)
+
+QG: <Questiongroup: ivrs v1>
+Type: <Question: Was the school open? - checkbox>
+id: 99 (Not deleted)
+
+QG: <Questiongroup: ivrs v2>, <Questiongroup: ivrs v3>, <Questiongroup: ivrs v4>
+Type: <Question: Was the school open? - checkbox>
+id: 129
+
+Now belongs to:-
+QG: <Questiongroup: ivrs v2>, <Questiongroup: ivrs v3>, <Questiongroup: ivrs v4>, <Questiongroup: ivrs v1>, <Questiongroup: web v2>
+Type: <Question: Was the school open? - checkbox>
+id: 129
+
+Production:
+
+Belonged to:-
+QG: <Questiongroup: web v2>
+Type: <Question: Was the school open? - radio>
+id: 141 (Not deleted)
+
+QG: <Questiongroup: ivrs v1>
+Type: <Question: Was the school open? - checkbox>
+id: 99 (Not deleted)
+
+QG: <Questiongroup: ivrs v2>, <Questiongroup: ivrs v3>, <Questiongroup: ivrs v4>
+Type: <Question: Was the school open? - checkbox>
+id: 129
