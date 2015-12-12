@@ -28,34 +28,34 @@ Question: "Was the school open?"
 Dev:
 
 Belonged to:-
-QG: Questiongroup: web v2
-Type: Question: Was the school open? - radio
-id: 141 (Not deleted)
+ - QG: Questiongroup: web v2
+ - Type: Question: Was the school open? - radio
+ - id: 141 (Not deleted)
 
-QG: Questiongroup: ivrs v1
-Type: Question: Was the school open? - checkbox
-id: 99 (Not deleted)
+ - QG: Questiongroup: ivrs v1
+ - Type: Question: Was the school open? - checkbox
+ - id: 99 (Not deleted)
 
-QG: Questiongroup: ivrs v2, Questiongroup: ivrs v3, Questiongroup: ivrs v4
-Type: Question: Was the school open? - checkbox
-id: 129
+ - QG: Questiongroup: ivrs v2, Questiongroup: ivrs v3, Questiongroup: ivrs v4
+ - Type: Question: Was the school open? - checkbox
+ - id: 129
 
 Now belongs to:-
-QG: Questiongroup: ivrs v2, Questiongroup: ivrs v3, Questiongroup: ivrs v4, Questiongroup: ivrs v1, Questiongroup: web v2
-Type: Question: Was the school open? - checkbox
-id: 129
+ - QG: Questiongroup: ivrs v2, Questiongroup: ivrs v3, Questiongroup: ivrs v4, Questiongroup: ivrs v1, Questiongroup: web v2
+ - Type: Question: Was the school open? - checkbox
+ - id: 129
 
 Production:
 
 Belonged to:-
-QG: Questiongroup: web v2
-Type: Question: Was the school open? - radio
-id: 141 (Not deleted)
+ - QG: Questiongroup: web v2
+ - Type: Question: Was the school open? - radio
+ - id: 141 (Not deleted)
 
-QG: Questiongroup: ivrs v1
-Type: Question: Was the school open? - checkbox
-id: 99 (Not deleted)
+ - QG: Questiongroup: ivrs v1
+ - Type: Question: Was the school open? - checkbox
+ - id: 99 (Not deleted)
 
-QG: Questiongroup: ivrs v2, Questiongroup: ivrs v3, Questiongroup: ivrs v4
-Type: Question: Was the school open? - checkbox
-id: 129
+ - QG: Questiongroup: ivrs v2, Questiongroup: ivrs v3, Questiongroup: ivrs v4
+ - Type: Question: Was the school open? - checkbox
+ - id: 129
