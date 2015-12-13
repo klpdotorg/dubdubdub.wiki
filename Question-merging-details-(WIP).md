@@ -23,7 +23,10 @@
 
 ### Current state of affairs
 
-Question: "Was the school open?"
+## Question 1:
+
+* Permanent: "Was the school open?"
+* To be merged: "Was the school open?"
 
 * On Dev and Production:
 
@@ -34,6 +37,38 @@ Belonged to:-
  - QG: Questiongroup: web v2
  - Type: Question: Was the school open? - radio
  - id: 141 (Not deleted)
+
+2.
+
+ - QG: Questiongroup: ivrs v1
+ - Type: Question: Was the school open? - checkbox
+ - id: 99 (Not deleted)
+
+3.
+
+ - QG: Questiongroup: ivrs v2, Questiongroup: ivrs v3, Questiongroup: ivrs v4
+ - Type: Question: Was the school open? - checkbox
+ - id: 129
+
+Now belongs to:-
+ - QG: Questiongroup: ivrs v2, Questiongroup: ivrs v3, Questiongroup: ivrs v4, Questiongroup: ivrs v1, Questiongroup: web v2
+ - Type: Question: Was the school open? - checkbox
+ - id: 129
+
+## Question 2:
+
+* Permanent: "Were the toilets for children in good condition?"
+* To be merged: "Are all the toilets in the school functional?"
+
+* On Dev:
+
+Belonged to:-
+
+1.
+
+ - QG: Questiongroup: web v2
+ - Type: Question: Are all the toilets in the school functional? - radio
+ - id: 142 (Not deleted)
 
 2.
 
