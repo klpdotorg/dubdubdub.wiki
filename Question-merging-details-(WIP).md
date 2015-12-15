@@ -83,6 +83,15 @@ Belonged to:-
  - id: 102
 
 Now belongs to:-
- - QG: Questiongroup: ivrs v2, Questiongroup: ivrs v3, Questiongroup: ivrs v4, Questiongroup: ivrs v1, Questiongroup: web v2
- - Type: Question: Was the school open? - checkbox
- - id: 129
+
+1.
+
+ - QG: Questiongroup: web v2
+ - Type: Question: Are all the toilets in the school functional? - radio
+ - id: 142 (Not deleted)
+
+2.
+
+ - QG: Questiongroup: ivrs v4, Questiongroup: ivrs v3, Questiongroup: community v4, Questiongroup: ivrs v2, Questiongroup: ivrs v1
+ - Type: Were the toilets for children in good condition? - checkbox
+ - id: 102
