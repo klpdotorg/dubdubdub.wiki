@@ -8,6 +8,7 @@ We are sticking to how the [Twitter API](https://dev.twitter.com/docs/api/1.1) i
 Returns surveys with ID, Name, Status, Partner, Type (School/Preschool), Number of Questions, Created By, Created Date, Last Modified. Paginated.
 
 Status: Implemented.
+
 Note: We don't have Partner, Type, Created By, Created Date, Last Modified
 
 Query parameters
@@ -27,6 +28,7 @@ Response - `{'page': 1, 'count': 3, 'next': 'url', 'previous': 'url, 'surveys': 
 #### 2. POST /api/v:version/surveys/
 
 Status: Implemented.
+
 Note: We don't have Partner, Type, Created By, Created Date, Last Modified
 
 Send a JSON with Survey details (Name, Status, Partner, Type-School/Preschool, Created By, Created Date, Last Modified). Return the Survey object.
@@ -34,6 +36,7 @@ Send a JSON with Survey details (Name, Status, Partner, Type-School/Preschool, C
 #### 3. PATCH /api/v:version/surveys/:id/
 
 Status: Implemented.
+
 Note: We don't have Partner, Type, Created By, Created Date, Last Modified
 
 Send a JSON with Survey details all/some modified (Name, Status, Partner, Type-School/Preschool, Last Modified). Return the Survey object. This can be used to "Archive" a survey also. 
@@ -43,6 +46,7 @@ Send a JSON with Survey details all/some modified (Name, Status, Partner, Type-S
 #### 1. GET /api/v:version/surveys/:id/questions
 
 Status: Implemented.
+
 Note: We don't have Free Text.
 
 Returns questions by Survey Id with ID, Text, Type (Radio, Checkbox, Free Text, Numeric for rendering), Allowed Values/Range (for Validation)
@@ -54,6 +58,7 @@ Response - `{'survey_id': 1234, 'questions': [surveys]}`
 #### 2. POST /api/v:version/surveys/:id/questions/
 
 Status: Implemented.
+
 Note: We don't have Free Text.
 
 Send a JSON with Question Details - ID, Text, Type (Radio, Checkbox, Free Text, Numeric for rendering), Allowed Values/Range (for Validation). Return the Question object.
@@ -61,6 +66,7 @@ Send a JSON with Question Details - ID, Text, Type (Radio, Checkbox, Free Text, 
 #### 3. PATCH /api/v:version/surveys/:id/questions/:id
 
 Status: Implemented.
+
 Note: We don't have Free Text.
 
 Send a JSON with Question Details modified - Text, Type (Radio, Checkbox, Free Text, Numeric for rendering), Allowed Values/Range (for Validation). Return the Question object.
@@ -77,6 +83,7 @@ Do we manage users - Probably not, we should just bulk create or if a sign up ha
 #### 1. GET /api/v:version/surveys/
 
 Status: Implemented.
+
 Note: We will use filter parameters for searching surveys. If it requires complicated search fields, we will override the list() method and implement it on our own.
 
 Send a JSON with (User name, User ID, Survey Name, Survey ID, School ID, Start of survey Entry, Last entry?, Status - Completed/ Partial/Incomplete). This cross references the stories, answers and the User Table
