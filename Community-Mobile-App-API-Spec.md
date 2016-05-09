@@ -1,1 +1,68 @@
-test
+API endpoints are broadly classified based on the Entities:
+(Note: the URL structure is not very well thought. We can always change it. Unless otherwise noted, all response is JSON.)
+We are sticking to how the [Twitter API](https://dev.twitter.com/docs/api/1.1) is and following some pagination aspects of [WorldBank API](http://data.worldbank.org/node/11).
+
+## Surveys
+
+### 1. GET /api/v:version/survey/list. Returns surveys with ID, Name, Status, Partner, Type (School/Preschool), Number of Questions, Created By, Created Date, Last Modified. Paginated.
+Query parameters
+   * format. Optional (CSV, JSON). Default JSON.
+   * page. Optional. Default 1.
+   * per_page. Optional. Default 50. If 0, fetches all.
+   * bbox. Optional.
+   * type. Optional. 'all', 'schools', 'preschools'. Default is 'all'.
+   * created_before. Optional. date in mm-dd-yyyy
+   * partner. Optional. partner=<partner_id>
+   * status. Optional. 'all','draft','archived','deployed'. Default is 'all'.
+   * created_by. Optional. created_by=<user_id>.
+
+Pagination - specify page number in the response.
+Response - `{'page': 1, 'count': 3, 'next': 'url', 'previous': 'url, 'surveys': [surveys]}`
+
+### 2. POST /api/v:version/survey/add/ - Send a JSON with Survey details (Name, Status, Partner, Type-School/Preschool, Created By, Created Date, Last Modified). Return the Survey object.
+
+### 3. POST /api/v:version/survey/:id/modify/ - Send a JSON with Survey details all/some modified (Name, Status, Partner, Type-School/Preschool, Last Modified). Return the Survey object. This can be used to "Archive" a survey also. 
+
+## Questions
+
+### 1. GET /api/v:version/survey/:id/questions. Returns questions by Survey Id with ID, Text, Type (Radio, Checkbox, Free Text, Numeric for rendering), Allowed Values/Range (for Validation)
+Query parameters
+   * format. Optional (CSV, JSON). Default JSON.
+
+Response - `{'survey_id': 1234, 'questions': [surveys]}`
+
+### 2. POST /api/v:version/survey/:id/question/add - Send a JSON with Question Details - ID, Text, Type (Radio, Checkbox, Free Text, Numeric for rendering), Allowed Values/Range (for Validation). Return the Question object.
+
+### 3. POST /api/v:version/survey/:id/question/:id/modify - Send a JSON with Question Details modified - Text, Type (Radio, Checkbox, Free Text, Numeric for rendering), Allowed Values/Range (for Validation). Return the Question object.
+
+### 4. POST /api/v:version/survey/:id/question/:id/delete - Send a JSON with Question ID.
+
+## Users? 
+
+Do we manage users - Probably not, we should just bulk create or if a sign up happens from the app, attach a user role that allows to enter surveys by default.
+
+## Search
+### 1. GET /api/v:version/survey/search  Send a JSON with (User name, User ID, Survey Name, Survey ID, School ID, Start of survey Entry, Last entry?, Status - Completed/ Partial/Incomplete). This cross references the stories, answers and the User Table
+Query parameters
+   start-date and end-date. Optional.
+   boundary. Optional. admin1=<ID>...admin3=<ID>, school=<ID>
+   type. Optional. School/ Preschool
+   userid. Optional.
+   
+## Stories and Answers 
+(These api definitions in further detail are already there and available, somewhere on the wiki, Haris can help update)
+
+### 1. POST /api/v:version/stories/:school/answers - Send a JSON with question ID and answers. Return the story object.
+
+### 2 GET /api/v:version/stories/ - Return the total number of stories, comments of each story if available for the school ID.
+Query parameters
+   source (web, ivrs, csv, mobile). Optional. Default web.
+   start-date and end-date. Optional.
+   version. Optional.
+   boundary. Optional. admin1=<ID>...admin3=<ID>, school=<ID>
+   type. Optional. School/ Preschool
+   verified. Optional. "True", "False","All" Default is "all"
+
+### 3. GET /api/v:version/stories/verify - Return all the stories that are not verified.
+
+### 4. POST /api/v:version/stories/:id/verify - Set the story as verified.
