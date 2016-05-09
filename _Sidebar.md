@@ -9,3 +9,4 @@
 * [Users](https://github.com/klpdotorg/dubdubdub/wiki/API-Specification#users)
 * [Reports](https://github.com/klpdotorg/dubdubdub/wiki/API-Specification#reports)
 * [Data Exports](https://github.com/klpdotorg/dubdubdub/wiki/API-Specification#data-exports)
+* [Community Mobile](https://github.com/klpdotorg/dubdubdub/wiki/API-Specification#mobile)
