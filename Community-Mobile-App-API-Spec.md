@@ -1,3 +1,5 @@
+# API Endpoints
+
 API endpoints are broadly classified based on the Entities:
 (Note: the URL structure is not very well thought. We can always change it. Unless otherwise noted, all response is JSON.)
 We are sticking to how the [Twitter API](https://dev.twitter.com/docs/api/1.1) is and following some pagination aspects of [WorldBank API](http://data.worldbank.org/node/11).
