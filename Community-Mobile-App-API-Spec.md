@@ -114,3 +114,6 @@ Query parameters
 #### 3. GET /api/v:version/stories/verify - Return all the stories that are not verified.
 
 #### 4. POST /api/v:version/stories/:id/verify - Set the story as verified.
+
+
+
