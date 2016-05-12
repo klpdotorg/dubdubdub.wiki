@@ -78,7 +78,25 @@ Send a JSON with Question ID.
 
 ## Users? 
 
-Do we manage users - Probably not, we should just bulk create or if a sign up happens from the app, attach a user role that allows to enter surveys by default.
+The following list is taken from the dubdubdub API spec.
+
+### 1. POST /user/users : Creates a new user
+
+### 2. GET /user/users : lists users (only for admin)
+
+### 3. GET /user/profile : gets user's own profile
+
+### 4. PATCH /user/profile : edit profile
+
+### 5. POST /user/signin : Login
+
+### 6. POST /user/signout : Logout
+
+### 7. GET /user/resend_verification : Re-send email verification
+
+### 8. GET /user/resend_pin : Re-send SMS PIN
+
+### 9. POST /user/verify_pin : post SMS PIN for verification
 
 ## Search
 
