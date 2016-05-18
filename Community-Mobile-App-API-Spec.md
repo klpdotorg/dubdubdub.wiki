@@ -27,6 +27,39 @@ Query parameters
 Pagination - specify page number in the response.
 Response - `{'page': 1, 'count': 3, 'next': 'url', 'previous': 'url, 'surveys': [surveys]}`
 
+        var data = [
+                {
+                    "name":"Community Survey",
+                    "id": 1, 
+                    "partner" :"Akshara Foundation",
+                    "createdby":"Megha V",
+                    "lastmodified":"05/12/2016 12:00 PM",
+                    "createdon":"02/12/2016 12:45 PM",
+                    "questions":8,
+                    "status":"draft"
+                },
+                {
+                    "name":"Mid-Day Meal Survey",
+                    "id": 2, 
+                    "partner" :"Akshaya Patra",
+                    "createdby":"Megha V",
+                    "lastmodified":"02/12/2016 12:45 PM",
+                    "createdon":"02/12/2016 12:45 PM",
+                    "questions":4,
+                    "status":"active"
+                },
+                {
+                    "name":"Infrastructure Survey",
+                    "id": 1, 
+                    "partner" :"Dept. Of Education",
+                    "createdby":"Megha V",
+                    "lastmodified":"01/26/2016 5:00 PM",
+                    "createdon":"01/26/2016 5:00 PM",
+                    "questions":7,
+                    "status":"draft"
+                }
+            ];
+
 #### 2. POST /api/v:version/surveys/
 
 Status: Implemented.
@@ -42,6 +75,24 @@ Status: Implemented.
 Note: We don't have Partner, Type, Created By, Created Date, Last Modified
 
 Send a JSON with Survey details all/some modified (Name, Status, Partner, Type-School/Preschool, Last Modified). Return the Survey object. This can be used to "Archive" a survey also. 
+
+              var survey= {
+                    "name":"Community Survey",
+                    "id": 1, 
+                    "partner" :"Akshara Foundation",
+                    "createdby":"Megha V",
+                    "lastmodified":"05/12/2016 12:00 PM",
+                    "createdon":"05/12/2016 12:45 PM",
+                    "status":"draft",
+                    "end_date":'2016-12-31',
+                    "start_date":'2016-06-01', 
+                    "questions" : [
+                        {"sequence":1, "text":"Does the school have drinking water?","responses":"0,1","type":"radio"},
+                        {"sequence":2, "text":"Does the school have Girl's Toilets?","responses":"0,1","type":"radio"},
+                        {"sequence":3, "text":"Does the school have Playground?","responses":"0,1","type":"radio"}
+            
+                    ]
+                };
 
 ## Questions
 
